@@ -1,0 +1,316 @@
+diff --git a/vllm_omni/diffusion/models/wan2_2/pipeline_wan2_2.py b/vllm_omni/diffusion/models/wan2_2/pipeline_wan2_2.py
+--- a/vllm_omni/diffusion/models/wan2_2/pipeline_wan2_2.py
++++ b/vllm_omni/diffusion/models/wan2_2/pipeline_wan2_2.py
+@@ -240,7 +240,10 @@
+     return pre_process_func
+ 
+ 
+-class Wan22Pipeline(nn.Module, CFGParallelMixin, ProgressBarMixin, DiffusionPipelineProfilerMixin):
++from wanserve_pipeline import WanStepExecution
++
++
++class Wan22Pipeline(nn.Module, CFGParallelMixin, ProgressBarMixin, DiffusionPipelineProfilerMixin, WanStepExecution):
+     def __init__(
+         self,
+         *,
+@@ -407,84 +410,95 @@
+             for t in timesteps:
+                 self._current_timestep = t
+ 
+-                # Select model based on timestep and boundary_ratio
+-                # High noise stage (t >= boundary_timestep): use transformer
+-                # Low noise stage (t < boundary_timestep): use transformer_2
+-                if boundary_timestep is not None and t < boundary_timestep:
+-                    # Low noise stage - always use guidance_high for this stage
+-                    current_guidance_scale = guidance_high
+-                    if self.transformer_2 is not None:
+-                        current_model = self.transformer_2
+-                    elif self.transformer is not None:
+-                        # Fallback to transformer if transformer_2 not loaded
+-                        current_model = self.transformer
+-                    else:
+-                        raise RuntimeError("No transformer available for low-noise stage")
+-                else:
+-                    # High noise stage - always use guidance_low for this stage
+-                    current_guidance_scale = guidance_low
+-                    if self.transformer is not None:
+-                        current_model = self.transformer
+-                    elif self.transformer_2 is not None:
+-                        # Fallback to transformer_2 if transformer not loaded
+-                        current_model = self.transformer_2
+-                    else:
+-                        raise RuntimeError("No transformer available for high-noise stage")
++                noise_pred, do_true_cfg = self._predict_wan_step(
++                    t, latents, prompt_embeds, negative_prompt_embeds, guidance_low, guidance_high,
++                    boundary_timestep, dtype, attention_kwargs, latent_condition, first_frame_mask,
++                )
++                latents = self.scheduler_step_maybe_with_cfg(noise_pred, t, latents, do_true_cfg)
++                pbar.update()
+ 
+-                if self.expand_timesteps and latent_condition is not None:
+-                    # I2V mode: blend condition with latents using mask
+-                    latent_model_input = (1 - first_frame_mask) * latent_condition + first_frame_mask * latents
+-                    latent_model_input = latent_model_input.to(dtype)
++        return latents
+ 
+-                    # Expand timesteps per patch - use floor division to match patch embedding
+-                    patch_size = self.transformer_config.patch_size
+-                    patch_height = latents.shape[3] // patch_size[1]
+-                    patch_width = latents.shape[4] // patch_size[2]
++    def _predict_wan_step(
++        self, t, latents, prompt_embeds, negative_prompt_embeds, guidance_low, guidance_high,
++        boundary_timestep, dtype, attention_kwargs, latent_condition, first_frame_mask, cfg_predictor=None,
++    ):
++        # Select model based on timestep and boundary_ratio
++        # High noise stage (t >= boundary_timestep): use transformer
++        # Low noise stage (t < boundary_timestep): use transformer_2
++        if boundary_timestep is not None and t < boundary_timestep:
++            # Low noise stage - always use guidance_high for this stage
++            current_guidance_scale = guidance_high
++            if self.transformer_2 is not None:
++                current_model = self.transformer_2
++            elif self.transformer is not None:
++                # Fallback to transformer if transformer_2 not loaded
++                current_model = self.transformer
++            else:
++                raise RuntimeError("No transformer available for low-noise stage")
++        else:
++            # High noise stage - always use guidance_low for this stage
++            current_guidance_scale = guidance_low
++            if self.transformer is not None:
++                current_model = self.transformer
++            elif self.transformer_2 is not None:
++                # Fallback to transformer_2 if transformer not loaded
++                current_model = self.transformer_2
++            else:
++                raise RuntimeError("No transformer available for high-noise stage")
+ 
+-                    # Create mask at patch resolution (same as hidden states sequence length)
+-                    patch_mask = first_frame_mask[:, :, :, :: patch_size[1], :: patch_size[2]]
+-                    patch_mask = patch_mask[:, :, :, :patch_height, :patch_width]  # Ensure correct dimensions
+-                    temp_ts = (patch_mask[0][0] * t).flatten()
+-                    timestep = temp_ts.unsqueeze(0).expand(latents.shape[0], -1)
+-                else:
+-                    # T2V mode: standard forward
+-                    latent_model_input = latents.to(dtype)
+-                    timestep = t.expand(latents.shape[0])
++        if self.expand_timesteps and latent_condition is not None:
++            # I2V mode: blend condition with latents using mask
++            latent_model_input = (1 - first_frame_mask) * latent_condition + first_frame_mask * latents
++            latent_model_input = latent_model_input.to(dtype)
+ 
+-                do_true_cfg = current_guidance_scale > 1.0 and negative_prompt_embeds is not None
+-                positive_kwargs = {
+-                    "hidden_states": latent_model_input,
+-                    "timestep": timestep,
+-                    "encoder_hidden_states": prompt_embeds,
+-                    "attention_kwargs": attention_kwargs,
+-                    "return_dict": False,
+-                    "current_model": current_model,
+-                }
+-                if do_true_cfg:
+-                    negative_kwargs = {
+-                        "hidden_states": latent_model_input,
+-                        "timestep": timestep,
+-                        "encoder_hidden_states": negative_prompt_embeds,
+-                        "attention_kwargs": attention_kwargs,
+-                        "return_dict": False,
+-                        "current_model": current_model,
+-                    }
+-                else:
+-                    negative_kwargs = None
++            # Expand timesteps per patch - use floor division to match patch embedding
++            patch_size = self.transformer_config.patch_size
++            patch_height = latents.shape[3] // patch_size[1]
++            patch_width = latents.shape[4] // patch_size[2]
+ 
+-                noise_pred = self.predict_noise_maybe_with_cfg(
+-                    do_true_cfg=do_true_cfg,
+-                    true_cfg_scale=current_guidance_scale,
+-                    positive_kwargs=positive_kwargs,
+-                    negative_kwargs=negative_kwargs,
+-                    cfg_normalize=False,
+-                )
++            # Create mask at patch resolution (same as hidden states sequence length)
++            patch_mask = first_frame_mask[:, :, :, :: patch_size[1], :: patch_size[2]]
++            patch_mask = patch_mask[:, :, :, :patch_height, :patch_width]  # Ensure correct dimensions
++            temp_ts = (patch_mask[0][0] * t).flatten()
++            timestep = temp_ts.unsqueeze(0).expand(latents.shape[0], -1)
++        else:
++            # T2V mode: standard forward
++            latent_model_input = latents.to(dtype)
++            timestep = t.expand(latents.shape[0])
+ 
+-                latents = self.scheduler_step_maybe_with_cfg(noise_pred, t, latents, do_true_cfg)
+-                pbar.update()
++        do_true_cfg = current_guidance_scale > 1.0 and negative_prompt_embeds is not None
++        positive_kwargs = {
++            "hidden_states": latent_model_input,
++            "timestep": timestep,
++            "encoder_hidden_states": prompt_embeds,
++            "attention_kwargs": attention_kwargs,
++            "return_dict": False,
++            "current_model": current_model,
++        }
++        if do_true_cfg:
++            negative_kwargs = {
++                "hidden_states": latent_model_input,
++                "timestep": timestep,
++                "encoder_hidden_states": negative_prompt_embeds,
++                "attention_kwargs": attention_kwargs,
++                "return_dict": False,
++                "current_model": current_model,
++            }
++        else:
++            negative_kwargs = None
+ 
+-        return latents
++        predictor = cfg_predictor or self.predict_noise_maybe_with_cfg
++        noise_pred = predictor(
++            do_true_cfg=do_true_cfg,
++            true_cfg_scale=current_guidance_scale,
++            positive_kwargs=positive_kwargs,
++            negative_kwargs=negative_kwargs,
++            cfg_normalize=False,
++        )
+ 
++        return noise_pred, do_true_cfg
++
+     def forward(
+         self,
+         req: OmniDiffusionRequest,
+@@ -500,6 +514,7 @@
+         prompt_embeds: torch.Tensor | None = None,
+         negative_prompt_embeds: torch.Tensor | None = None,
+         attention_kwargs: dict | None = None,
++        _stepwise_prepare: bool = False,
+         **kwargs,
+     ) -> DiffusionOutput:
+         # Get parameters from request or arguments
+@@ -542,8 +557,9 @@
+         )
+ 
+         # record guidance for properties
+-        self._guidance_scale = guidance_low
+-        self._guidance_scale_2 = guidance_high
++        if not _stepwise_prepare:
++            self._guidance_scale = guidance_low
++            self._guidance_scale_2 = guidance_high
+ 
+         # Prefer engine-configured boundary_ratio, but allow per-request fallback.
+         boundary_ratio = self.boundary_ratio if self.boundary_ratio is not None else req.sampling_params.boundary_ratio
+@@ -613,18 +629,25 @@
+ 
+         sample_solver = resolve_wan_sample_solver(req, default=self._sample_solver)
+         flow_shift = resolve_wan_flow_shift(req, self.od_config)
+-        if sample_solver != self._sample_solver or abs(flow_shift - self._flow_shift) > 1e-6:
+-            self.scheduler = build_wan_scheduler(sample_solver, flow_shift)
+-            self._sample_solver = sample_solver
+-            self._flow_shift = flow_shift
++        if _stepwise_prepare:
++            if sample_solver != "unipc" or guidance_low != guidance_high:
++                raise ValueError("Wan step execution requires UniPC and one guidance scale")
++            scheduler = build_wan_scheduler(sample_solver, flow_shift)
++        else:
++            if sample_solver != self._sample_solver or abs(flow_shift - self._flow_shift) > 1e-6:
++                self.scheduler = build_wan_scheduler(sample_solver, flow_shift)
++                self._sample_solver = sample_solver
++                self._flow_shift = flow_shift
++            scheduler = self.scheduler
+ 
+         # Timesteps
+-        self.scheduler.set_timesteps(num_steps, device=device)
+-        timesteps = self.scheduler.timesteps
+-        self._num_timesteps = len(timesteps)
++        scheduler.set_timesteps(num_steps, device=device)
++        timesteps = scheduler.timesteps
++        if not _stepwise_prepare:
++            self._num_timesteps = len(timesteps)
+         boundary_timestep = None
+         if boundary_ratio is not None:
+-            boundary_timestep = boundary_ratio * self.scheduler.config.num_train_timesteps
++            boundary_timestep = boundary_ratio * scheduler.config.num_train_timesteps
+ 
+         if DEBUG_PERF:
+             _t_latent_prep_start = time.perf_counter()
+@@ -725,9 +748,7 @@
+         if attention_kwargs is None:
+             attention_kwargs = {}
+ 
+-        if DEBUG_PERF:
+-            _t_denoise_start = time.perf_counter()
+-        latents = self.diffuse(
++        denoise_inputs = dict(
+             latents=latents,
+             timesteps=timesteps,
+             prompt_embeds=prompt_embeds,
+@@ -740,7 +761,13 @@
+             latent_condition=latent_condition,
+             first_frame_mask=first_frame_mask,
+         )
++        if _stepwise_prepare:
++            return denoise_inputs, scheduler
+ 
++        if DEBUG_PERF:
++            _t_denoise_start = time.perf_counter()
++        latents = self.diffuse(**denoise_inputs)
++
+         # Wan2.2 is prone to out of memory errors when predicting large videos
+         # so we empty the cache here to avoid OOM before vae decoding.
+         if current_omni_platform.is_available():
+@@ -750,26 +777,9 @@
+             current_omni_platform.synchronize()
+             _t_denoise_ms = (time.perf_counter() - _t_denoise_start) * 1000
+ 
+-        # For I2V mode: blend final latents with condition
+-        if self.expand_timesteps and latent_condition is not None:
+-            latents = (1 - first_frame_mask) * latent_condition + first_frame_mask * latents
+-
+         if DEBUG_PERF:
+             _t_decode_start = time.perf_counter()
+-        if output_type == "latent":
+-            output = latents
+-        else:
+-            latents = latents.to(self.vae.dtype)
+-            latents_mean = (
+-                torch.tensor(self.vae.config.latents_mean)
+-                .view(1, self.vae.config.z_dim, 1, 1, 1)
+-                .to(latents.device, latents.dtype)
+-            )
+-            latents_std = 1.0 / torch.tensor(self.vae.config.latents_std).view(1, self.vae.config.z_dim, 1, 1, 1).to(
+-                latents.device, latents.dtype
+-            )
+-            latents = latents / latents_std + latents_mean
+-            output = self.vae.decode(latents, return_dict=False)[0]
++        output = self._decode_wan_latents(latents, latent_condition, first_frame_mask, output_type)
+ 
+         if DEBUG_PERF:
+             current_omni_platform.synchronize()
+@@ -797,6 +807,27 @@
+             output=output, stage_durations=self.stage_durations if hasattr(self, "stage_durations") else None
+         )
+ 
++    def _decode_wan_latents(self, latents, latent_condition, first_frame_mask, output_type):
++        # For I2V mode: blend final latents with condition
++        if self.expand_timesteps and latent_condition is not None:
++            latents = (1 - first_frame_mask) * latent_condition + first_frame_mask * latents
++
++        if output_type == "latent":
++            output = latents
++        else:
++            latents = latents.to(self.vae.dtype)
++            latents_mean = (
++                torch.tensor(self.vae.config.latents_mean)
++                .view(1, self.vae.config.z_dim, 1, 1, 1)
++                .to(latents.device, latents.dtype)
++            )
++            latents_std = 1.0 / torch.tensor(self.vae.config.latents_std).view(1, self.vae.config.z_dim, 1, 1, 1).to(
++                latents.device, latents.dtype
++            )
++            latents = latents / latents_std + latents_mean
++            output = self.vae.decode(latents, return_dict=False)[0]
++        return output
++
+     def predict_noise(self, current_model: nn.Module | None = None, **kwargs: Any) -> torch.Tensor:
+         """
+         Forward pass through transformer to predict noise.

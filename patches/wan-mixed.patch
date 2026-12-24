@@ -1,0 +1,22 @@
+diff --git a/vllm_omni/diffusion/models/wan2_2/pipeline_wan2_2.py b/vllm_omni/diffusion/models/wan2_2/pipeline_wan2_2.py
+--- a/vllm_omni/diffusion/models/wan2_2/pipeline_wan2_2.py
++++ b/vllm_omni/diffusion/models/wan2_2/pipeline_wan2_2.py
+@@ -242,5 +242,5 @@
+ 
+-from wanserve_pipeline import WanStepExecution
++from wanserve_pipeline import WanStepExecution, mixed_benchmark_enabled
+ 
+ 
+ class Wan22Pipeline(nn.Module, CFGParallelMixin, ProgressBarMixin, DiffusionPipelineProfilerMixin, WanStepExecution):
+@@ -407,4 +407,5 @@
+         first_frame_mask: torch.Tensor | None = None,
+     ) -> torch.Tensor:
++        cfg_predictor = self.wanserve_predict_cfg if mixed_benchmark_enabled() else None
+         with self.progress_bar(total=len(timesteps)) as pbar:
+             for t in timesteps:
+@@ -415,4 +416,5 @@
+                     t, latents, prompt_embeds, negative_prompt_embeds, guidance_low, guidance_high,
+                     boundary_timestep, dtype, attention_kwargs, latent_condition, first_frame_mask,
++                    cfg_predictor=cfg_predictor,
+                 )
+                 latents = self.scheduler_step_maybe_with_cfg(noise_pred, t, latents, do_true_cfg)

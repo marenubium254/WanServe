@@ -1,0 +1,112 @@
+{
+  "nominal_load": 0.8,
+  "seed": 42,
+  "policy_order": [
+    "request-fifo",
+    "step-fifo",
+    "short-first",
+    "preempt"
+  ],
+  "requests": [
+    {
+      "index": 0,
+      "case": "C",
+      "offset_s": 0.0
+    },
+    {
+      "index": 1,
+      "case": "A",
+      "offset_s": 6.346799837609115
+    },
+    {
+      "index": 2,
+      "case": "C",
+      "offset_s": 16.045187078965604
+    },
+    {
+      "index": 3,
+      "case": "A",
+      "offset_s": 25.354892036620413
+    },
+    {
+      "index": 4,
+      "case": "A",
+      "offset_s": 29.545183758569074
+    },
+    {
+      "index": 5,
+      "case": "A",
+      "offset_s": 34.139946485912844
+    },
+    {
+      "index": 6,
+      "case": "C",
+      "offset_s": 36.65146003843028
+    },
+    {
+      "index": 7,
+      "case": "C",
+      "offset_s": 52.32830148541905
+    },
+    {
+      "index": 8,
+      "case": "A",
+      "offset_s": 63.2848499614086
+    },
+    {
+      "index": 9,
+      "case": "A",
+      "offset_s": 64.62497300581865
+    },
+    {
+      "index": 10,
+      "case": "C",
+      "offset_s": 68.85644598792506
+    },
+    {
+      "index": 11,
+      "case": "A",
+      "offset_s": 71.36455156534939
+    },
+    {
+      "index": 12,
+      "case": "A",
+      "offset_s": 73.23259044157874
+    },
+    {
+      "index": 13,
+      "case": "A",
+      "offset_s": 84.34031686330931
+    },
+    {
+      "index": 14,
+      "case": "A",
+      "offset_s": 85.17097516142933
+    },
+    {
+      "index": 15,
+      "case": "C",
+      "offset_s": 88.85293790267933
+    },
+    {
+      "index": 16,
+      "case": "A",
+      "offset_s": 92.27893060739257
+    },
+    {
+      "index": 17,
+      "case": "A",
+      "offset_s": 95.52644358113488
+    },
+    {
+      "index": 18,
+      "case": "A",
+      "offset_s": 97.893417755027
+    },
+    {
+      "index": 19,
+      "case": "A",
+      "offset_s": 98.23565735746685
+    }
+  ]
+}

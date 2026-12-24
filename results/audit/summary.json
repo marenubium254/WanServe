@@ -1,0 +1,528 @@
+{
+  "dispatch_order": [
+    "C",
+    "C",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C"
+  ],
+  "comparisons": {
+    "A": {
+      "video": {
+        "exact": true,
+        "max_abs": 0.0,
+        "relative_l2": 0.0
+      },
+      "tensors": {
+        "encode.pt": {
+          "latent": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "timesteps": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          }
+        },
+        "prediction-416.pt": {
+          "cond": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "uncond": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "guided": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          }
+        },
+        "prediction-624.pt": {
+          "cond": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "uncond": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "guided": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          }
+        },
+        "prediction-749.pt": {
+          "cond": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "uncond": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "guided": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          }
+        },
+        "prediction-833.pt": {
+          "cond": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "uncond": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "guided": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          }
+        },
+        "prediction-892.pt": {
+          "cond": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "uncond": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "guided": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          }
+        },
+        "prediction-937.pt": {
+          "cond": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "uncond": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "guided": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          }
+        },
+        "prediction-972.pt": {
+          "cond": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "uncond": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "guided": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          }
+        },
+        "prediction-999.pt": {
+          "cond": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "uncond": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "guided": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          }
+        },
+        "step-01.pt": {
+          "latent": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "timestep": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          }
+        },
+        "step-02.pt": {
+          "latent": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "timestep": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          }
+        },
+        "step-03.pt": {
+          "latent": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "timestep": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          }
+        },
+        "step-04.pt": {
+          "latent": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "timestep": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          }
+        },
+        "step-05.pt": {
+          "latent": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "timestep": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          }
+        },
+        "step-06.pt": {
+          "latent": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "timestep": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          }
+        },
+        "step-07.pt": {
+          "latent": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "timestep": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          }
+        },
+        "step-08.pt": {
+          "latent": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "timestep": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          }
+        }
+      }
+    },
+    "C": {
+      "video": {
+        "exact": true,
+        "max_abs": 0.0,
+        "relative_l2": 0.0
+      },
+      "tensors": {
+        "encode.pt": {
+          "latent": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "timesteps": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          }
+        },
+        "prediction-416.pt": {
+          "cond": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "uncond": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "guided": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          }
+        },
+        "prediction-624.pt": {
+          "cond": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "uncond": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "guided": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          }
+        },
+        "prediction-749.pt": {
+          "cond": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "uncond": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "guided": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          }
+        },
+        "prediction-833.pt": {
+          "cond": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "uncond": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "guided": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          }
+        },
+        "prediction-892.pt": {
+          "cond": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "uncond": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "guided": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          }
+        },
+        "prediction-937.pt": {
+          "cond": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "uncond": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "guided": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          }
+        },
+        "prediction-972.pt": {
+          "cond": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "uncond": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "guided": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          }
+        },
+        "prediction-999.pt": {
+          "cond": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "uncond": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "guided": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          }
+        },
+        "step-01.pt": {
+          "latent": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "timestep": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          }
+        },
+        "step-02.pt": {
+          "latent": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "timestep": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          }
+        },
+        "step-03.pt": {
+          "latent": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "timestep": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          }
+        },
+        "step-04.pt": {
+          "latent": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "timestep": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          }
+        },
+        "step-05.pt": {
+          "latent": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "timestep": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          }
+        },
+        "step-06.pt": {
+          "latent": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "timestep": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          }
+        },
+        "step-07.pt": {
+          "latent": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "timestep": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          }
+        },
+        "step-08.pt": {
+          "latent": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          },
+          "timestep": {
+            "exact": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0
+          }
+        }
+      }
+    }
+  }
+}

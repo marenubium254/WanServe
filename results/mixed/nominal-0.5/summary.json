@@ -1,0 +1,98 @@
+[
+  {
+    "nominal_load": 0.5,
+    "seed": 42,
+    "policy": "short-first",
+    "requests": 20,
+    "failures": 0,
+    "A": {
+      "n": 14,
+      "p50_s": 5.81254116515629,
+      "p95_s": 12.088934512343258
+    },
+    "C": {
+      "n": 6,
+      "p50_s": 11.67800160497427,
+      "p95_s": 12.268787812907249
+    },
+    "wall_s": 167.21496957307681,
+    "requests_per_min": 7.176390983796294,
+    "peak_allocated_gib": 27.919736862182617,
+    "peak_reserved_gib": 33.60546875,
+    "max_send_lag_s": 0.011834346067137957,
+    "pauses": 0,
+    "queue_overtakes": 0
+  },
+  {
+    "nominal_load": 0.5,
+    "seed": 42,
+    "policy": "preempt",
+    "requests": 20,
+    "failures": 0,
+    "A": {
+      "n": 14,
+      "p50_s": 4.650491301203147,
+      "p95_s": 12.140502652153373
+    },
+    "C": {
+      "n": 6,
+      "p50_s": 11.911405910504982,
+      "p95_s": 15.075696771033108
+    },
+    "wall_s": 167.26305394805968,
+    "requests_per_min": 7.174327932411403,
+    "peak_allocated_gib": 27.921406745910645,
+    "peak_reserved_gib": 33.60546875,
+    "max_send_lag_s": 0.043821885261991156,
+    "pauses": 2,
+    "queue_overtakes": 0
+  },
+  {
+    "nominal_load": 0.5,
+    "seed": 42,
+    "policy": "request-fifo",
+    "requests": 20,
+    "failures": 0,
+    "A": {
+      "n": 14,
+      "p50_s": 5.67613837798126,
+      "p95_s": 12.13098363019526
+    },
+    "C": {
+      "n": 6,
+      "p50_s": 11.611083015333861,
+      "p95_s": 12.114873153157532
+    },
+    "wall_s": 167.6179267480038,
+    "requests_per_min": 7.159138782357544,
+    "peak_allocated_gib": 27.92001962661743,
+    "peak_reserved_gib": 31.06640625,
+    "max_send_lag_s": 0.013850767774343353,
+    "pauses": 0,
+    "queue_overtakes": 0
+  },
+  {
+    "nominal_load": 0.5,
+    "seed": 42,
+    "policy": "step-fifo",
+    "requests": 20,
+    "failures": 0,
+    "A": {
+      "n": 14,
+      "p50_s": 5.567484599072486,
+      "p95_s": 12.140640303958207
+    },
+    "C": {
+      "n": 6,
+      "p50_s": 11.625525366980582,
+      "p95_s": 12.137514661997557
+    },
+    "wall_s": 168.13315818319097,
+    "requests_per_min": 7.1372001392641975,
+    "peak_allocated_gib": 27.91218090057373,
+    "peak_reserved_gib": 33.58984375,
+    "max_send_lag_s": 0.01424020124024139,
+    "pauses": 0,
+    "queue_overtakes": 0
+  }
+]

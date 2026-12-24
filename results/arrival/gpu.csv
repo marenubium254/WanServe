@@ -1,0 +1,2 @@
+name, uuid, driver_version, memory.free [MiB], utilization.gpu [%]
+NVIDIA A800 80GB PCIe, <GPU_UUID>, 535.309.01, 81050 MiB, 0 %

@@ -1,0 +1,200 @@
+{"event": "arrival", "time_s": 3998045.458122936, "request_id": "load-0.5-seed-314-request-fifo-0000"}
+{"event": "dispatch", "time_s": 3998045.458568003, "request_id": "load-0.5-seed-314-request-fifo-0000", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998050.652492502, "request_id": "load-0.5-seed-314-request-fifo-0001"}
+{"event": "dispatch", "time_s": 3998050.652946679, "request_id": "load-0.5-seed-314-request-fifo-0001", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998057.828193999, "request_id": "load-0.5-seed-314-request-fifo-0002"}
+{"event": "arrival", "time_s": 3998062.131988182, "request_id": "load-0.5-seed-314-request-fifo-0003"}
+{"event": "arrival", "time_s": 3998062.180805308, "request_id": "load-0.5-seed-314-request-fifo-0004"}
+{"event": "dispatch", "time_s": 3998062.28100744, "request_id": "load-0.5-seed-314-request-fifo-0002", "step": null, "new": true}
+{"event": "dispatch", "time_s": 3998066.317478088, "request_id": "load-0.5-seed-314-request-fifo-0003", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998066.829714381, "request_id": "load-0.5-seed-314-request-fifo-0005"}
+{"event": "arrival", "time_s": 3998069.144636589, "request_id": "load-0.5-seed-314-request-fifo-0006"}
+{"event": "dispatch", "time_s": 3998069.813647215, "request_id": "load-0.5-seed-314-request-fifo-0004", "step": null, "new": true}
+{"event": "dispatch", "time_s": 3998081.409778978, "request_id": "load-0.5-seed-314-request-fifo-0005", "step": null, "new": true}
+{"event": "dispatch", "time_s": 3998085.422836073, "request_id": "load-0.5-seed-314-request-fifo-0006", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998092.18967865, "request_id": "load-0.5-seed-314-request-fifo-0007"}
+{"event": "dispatch", "time_s": 3998097.020406692, "request_id": "load-0.5-seed-314-request-fifo-0007", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998132.520129555, "request_id": "load-0.5-seed-314-request-fifo-0008"}
+{"event": "dispatch", "time_s": 3998132.520727763, "request_id": "load-0.5-seed-314-request-fifo-0008", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998138.40369568, "request_id": "load-0.5-seed-314-request-fifo-0009"}
+{"event": "arrival", "time_s": 3998143.688569672, "request_id": "load-0.5-seed-314-request-fifo-0010"}
+{"event": "dispatch", "time_s": 3998144.650860891, "request_id": "load-0.5-seed-314-request-fifo-0009", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998144.756708559, "request_id": "load-0.5-seed-314-request-fifo-0011"}
+{"event": "arrival", "time_s": 3998148.113804713, "request_id": "load-0.5-seed-314-request-fifo-0012"}
+{"event": "dispatch", "time_s": 3998148.666432305, "request_id": "load-0.5-seed-314-request-fifo-0010", "step": null, "new": true}
+{"event": "dispatch", "time_s": 3998152.168908368, "request_id": "load-0.5-seed-314-request-fifo-0011", "step": null, "new": true}
+{"event": "dispatch", "time_s": 3998155.690098513, "request_id": "load-0.5-seed-314-request-fifo-0012", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998163.512418459, "request_id": "load-0.5-seed-314-request-fifo-0013"}
+{"event": "dispatch", "time_s": 3998163.512967445, "request_id": "load-0.5-seed-314-request-fifo-0013", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998166.837395382, "request_id": "load-0.5-seed-314-request-fifo-0014"}
+{"event": "dispatch", "time_s": 3998167.060564185, "request_id": "load-0.5-seed-314-request-fifo-0014", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998177.749793396, "request_id": "load-0.5-seed-314-request-fifo-0015"}
+{"event": "dispatch", "time_s": 3998177.750427558, "request_id": "load-0.5-seed-314-request-fifo-0015", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998181.273122245, "request_id": "load-0.5-seed-314-request-fifo-0016"}
+{"event": "arrival", "time_s": 3998181.359742861, "request_id": "load-0.5-seed-314-request-fifo-0017"}
+{"event": "dispatch", "time_s": 3998189.401625648, "request_id": "load-0.5-seed-314-request-fifo-0016", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998189.479746998, "request_id": "load-0.5-seed-314-request-fifo-0018"}
+{"event": "dispatch", "time_s": 3998193.423642343, "request_id": "load-0.5-seed-314-request-fifo-0017", "step": null, "new": true}
+{"event": "dispatch", "time_s": 3998196.937991586, "request_id": "load-0.5-seed-314-request-fifo-0018", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998201.642269087, "request_id": "load-0.5-seed-314-request-fifo-0019"}
+{"event": "dispatch", "time_s": 3998201.642866161, "request_id": "load-0.5-seed-314-request-fifo-0019", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998208.14446287, "request_id": "load-0.5-seed-314-request-fifo-0020"}
+{"event": "arrival", "time_s": 3998212.993920337, "request_id": "load-0.5-seed-314-request-fifo-0021"}
+{"event": "dispatch", "time_s": 3998213.249560779, "request_id": "load-0.5-seed-314-request-fifo-0020", "step": null, "new": true}
+{"event": "dispatch", "time_s": 3998217.282259089, "request_id": "load-0.5-seed-314-request-fifo-0021", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998221.623281594, "request_id": "load-0.5-seed-314-request-fifo-0022"}
+{"event": "arrival", "time_s": 3998224.409816479, "request_id": "load-0.5-seed-314-request-fifo-0023"}
+{"event": "dispatch", "time_s": 3998228.889089706, "request_id": "load-0.5-seed-314-request-fifo-0022", "step": null, "new": true}
+{"event": "dispatch", "time_s": 3998232.945871204, "request_id": "load-0.5-seed-314-request-fifo-0023", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998237.697155406, "request_id": "load-0.5-seed-314-request-fifo-0024"}
+{"event": "dispatch", "time_s": 3998244.551111644, "request_id": "load-0.5-seed-314-request-fifo-0024", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998259.076273664, "request_id": "load-0.5-seed-314-request-fifo-0025"}
+{"event": "dispatch", "time_s": 3998259.076797199, "request_id": "load-0.5-seed-314-request-fifo-0025", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998259.359215633, "request_id": "load-0.5-seed-314-request-fifo-0026"}
+{"event": "arrival", "time_s": 3998260.565096033, "request_id": "load-0.5-seed-314-request-fifo-0027"}
+{"event": "dispatch", "time_s": 3998270.761517155, "request_id": "load-0.5-seed-314-request-fifo-0026", "step": null, "new": true}
+{"event": "dispatch", "time_s": 3998282.901996955, "request_id": "load-0.5-seed-314-request-fifo-0027", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998299.56854226, "request_id": "load-0.5-seed-314-request-fifo-0028"}
+{"event": "dispatch", "time_s": 3998299.569148454, "request_id": "load-0.5-seed-314-request-fifo-0028", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998317.425249431, "request_id": "load-0.5-seed-314-request-fifo-0029"}
+{"event": "dispatch", "time_s": 3998317.425854909, "request_id": "load-0.5-seed-314-request-fifo-0029", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998320.081623207, "request_id": "load-0.5-seed-314-request-fifo-0030"}
+{"event": "dispatch", "time_s": 3998329.076526046, "request_id": "load-0.5-seed-314-request-fifo-0030", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998329.976998998, "request_id": "load-0.5-seed-314-request-fifo-0031"}
+{"event": "dispatch", "time_s": 3998333.10430959, "request_id": "load-0.5-seed-314-request-fifo-0031", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998335.62532153, "request_id": "load-0.5-seed-314-request-fifo-0032"}
+{"event": "dispatch", "time_s": 3998344.722773709, "request_id": "load-0.5-seed-314-request-fifo-0032", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998345.327982128, "request_id": "load-0.5-seed-314-request-fifo-0033"}
+{"event": "arrival", "time_s": 3998348.421700172, "request_id": "load-0.5-seed-314-request-fifo-0034"}
+{"event": "dispatch", "time_s": 3998348.745457001, "request_id": "load-0.5-seed-314-request-fifo-0033", "step": null, "new": true}
+{"event": "dispatch", "time_s": 3998360.350172891, "request_id": "load-0.5-seed-314-request-fifo-0034", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998372.880276384, "request_id": "load-0.5-seed-314-request-fifo-0035"}
+{"event": "dispatch", "time_s": 3998372.880864152, "request_id": "load-0.5-seed-314-request-fifo-0035", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998393.444636181, "request_id": "load-0.5-seed-314-request-fifo-0036"}
+{"event": "dispatch", "time_s": 3998393.445356196, "request_id": "load-0.5-seed-314-request-fifo-0036", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998417.834383157, "request_id": "load-0.5-seed-314-request-fifo-0037"}
+{"event": "dispatch", "time_s": 3998417.834970996, "request_id": "load-0.5-seed-314-request-fifo-0037", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998420.304531872, "request_id": "load-0.5-seed-314-request-fifo-0038"}
+{"event": "dispatch", "time_s": 3998421.88101262, "request_id": "load-0.5-seed-314-request-fifo-0038", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998439.750323426, "request_id": "load-0.5-seed-314-request-fifo-0039"}
+{"event": "dispatch", "time_s": 3998439.75094607, "request_id": "load-0.5-seed-314-request-fifo-0039", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998440.509820387, "request_id": "load-0.5-seed-314-request-fifo-0040"}
+{"event": "dispatch", "time_s": 3998443.327047271, "request_id": "load-0.5-seed-314-request-fifo-0040", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998450.757336045, "request_id": "load-0.5-seed-314-request-fifo-0041"}
+{"event": "dispatch", "time_s": 3998450.757909272, "request_id": "load-0.5-seed-314-request-fifo-0041", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998455.938223632, "request_id": "load-0.5-seed-314-request-fifo-0042"}
+{"event": "dispatch", "time_s": 3998462.36557446, "request_id": "load-0.5-seed-314-request-fifo-0042", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998466.482388156, "request_id": "load-0.5-seed-314-request-fifo-0043"}
+{"event": "dispatch", "time_s": 3998466.482808415, "request_id": "load-0.5-seed-314-request-fifo-0043", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998507.694688214, "request_id": "load-0.5-seed-314-request-fifo-0044"}
+{"event": "dispatch", "time_s": 3998507.695283907, "request_id": "load-0.5-seed-314-request-fifo-0044", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998528.635315031, "request_id": "load-0.5-seed-314-request-fifo-0045"}
+{"event": "dispatch", "time_s": 3998528.635921161, "request_id": "load-0.5-seed-314-request-fifo-0045", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998547.938854525, "request_id": "load-0.5-seed-314-request-fifo-0046"}
+{"event": "dispatch", "time_s": 3998547.939536767, "request_id": "load-0.5-seed-314-request-fifo-0046", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998569.355492698, "request_id": "load-0.5-seed-314-request-fifo-0047"}
+{"event": "dispatch", "time_s": 3998569.356133394, "request_id": "load-0.5-seed-314-request-fifo-0047", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998578.921596768, "request_id": "load-0.5-seed-314-request-fifo-0048"}
+{"event": "dispatch", "time_s": 3998578.922118726, "request_id": "load-0.5-seed-314-request-fifo-0048", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998594.264086102, "request_id": "load-0.5-seed-314-request-fifo-0049"}
+{"event": "dispatch", "time_s": 3998594.264699725, "request_id": "load-0.5-seed-314-request-fifo-0049", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998640.418333762, "request_id": "load-0.5-seed-314-request-fifo-0050"}
+{"event": "dispatch", "time_s": 3998640.418883124, "request_id": "load-0.5-seed-314-request-fifo-0050", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998648.568427213, "request_id": "load-0.5-seed-314-request-fifo-0051"}
+{"event": "dispatch", "time_s": 3998648.568943916, "request_id": "load-0.5-seed-314-request-fifo-0051", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998656.018895359, "request_id": "load-0.5-seed-314-request-fifo-0052"}
+{"event": "dispatch", "time_s": 3998656.019554692, "request_id": "load-0.5-seed-314-request-fifo-0052", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998659.371042926, "request_id": "load-0.5-seed-314-request-fifo-0053"}
+{"event": "dispatch", "time_s": 3998667.591024565, "request_id": "load-0.5-seed-314-request-fifo-0053", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998675.255723171, "request_id": "load-0.5-seed-314-request-fifo-0054"}
+{"event": "dispatch", "time_s": 3998675.256324165, "request_id": "load-0.5-seed-314-request-fifo-0054", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998756.011313035, "request_id": "load-0.5-seed-314-request-fifo-0055"}
+{"event": "dispatch", "time_s": 3998756.011919511, "request_id": "load-0.5-seed-314-request-fifo-0055", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998759.409374912, "request_id": "load-0.5-seed-314-request-fifo-0056"}
+{"event": "dispatch", "time_s": 3998759.577119741, "request_id": "load-0.5-seed-314-request-fifo-0056", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998767.785614185, "request_id": "load-0.5-seed-314-request-fifo-0057"}
+{"event": "dispatch", "time_s": 3998767.786137013, "request_id": "load-0.5-seed-314-request-fifo-0057", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998774.462078409, "request_id": "load-0.5-seed-314-request-fifo-0058"}
+{"event": "dispatch", "time_s": 3998774.462672451, "request_id": "load-0.5-seed-314-request-fifo-0058", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998790.759416463, "request_id": "load-0.5-seed-314-request-fifo-0059"}
+{"event": "dispatch", "time_s": 3998790.760066864, "request_id": "load-0.5-seed-314-request-fifo-0059", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998795.474562147, "request_id": "load-0.5-seed-314-request-fifo-0060"}
+{"event": "dispatch", "time_s": 3998795.475103885, "request_id": "load-0.5-seed-314-request-fifo-0060", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998796.07775739, "request_id": "load-0.5-seed-314-request-fifo-0061"}
+{"event": "dispatch", "time_s": 3998798.963889646, "request_id": "load-0.5-seed-314-request-fifo-0061", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998816.855935212, "request_id": "load-0.5-seed-314-request-fifo-0062"}
+{"event": "dispatch", "time_s": 3998816.856554994, "request_id": "load-0.5-seed-314-request-fifo-0062", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998826.17594173, "request_id": "load-0.5-seed-314-request-fifo-0063"}
+{"event": "dispatch", "time_s": 3998828.983481881, "request_id": "load-0.5-seed-314-request-fifo-0063", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998834.789724894, "request_id": "load-0.5-seed-314-request-fifo-0064"}
+{"event": "dispatch", "time_s": 3998841.112256369, "request_id": "load-0.5-seed-314-request-fifo-0064", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998851.001544279, "request_id": "load-0.5-seed-314-request-fifo-0065"}
+{"event": "dispatch", "time_s": 3998851.00215811, "request_id": "load-0.5-seed-314-request-fifo-0065", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998860.667231696, "request_id": "load-0.5-seed-314-request-fifo-0066"}
+{"event": "dispatch", "time_s": 3998860.667842815, "request_id": "load-0.5-seed-314-request-fifo-0066", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998865.579629832, "request_id": "load-0.5-seed-314-request-fifo-0067"}
+{"event": "dispatch", "time_s": 3998865.580148897, "request_id": "load-0.5-seed-314-request-fifo-0067", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998870.031540874, "request_id": "load-0.5-seed-314-request-fifo-0068"}
+{"event": "dispatch", "time_s": 3998870.032133928, "request_id": "load-0.5-seed-314-request-fifo-0068", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998870.745879431, "request_id": "load-0.5-seed-314-request-fifo-0069"}
+{"event": "dispatch", "time_s": 3998873.546734356, "request_id": "load-0.5-seed-314-request-fifo-0069", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998887.722306891, "request_id": "load-0.5-seed-314-request-fifo-0070"}
+{"event": "dispatch", "time_s": 3998887.722921844, "request_id": "load-0.5-seed-314-request-fifo-0070", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998889.441725147, "request_id": "load-0.5-seed-314-request-fifo-0071"}
+{"event": "arrival", "time_s": 3998890.802606187, "request_id": "load-0.5-seed-314-request-fifo-0072"}
+{"event": "dispatch", "time_s": 3998891.274695732, "request_id": "load-0.5-seed-314-request-fifo-0071", "step": null, "new": true}
+{"event": "dispatch", "time_s": 3998894.78340175, "request_id": "load-0.5-seed-314-request-fifo-0072", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998900.888115919, "request_id": "load-0.5-seed-314-request-fifo-0073"}
+{"event": "dispatch", "time_s": 3998900.888648443, "request_id": "load-0.5-seed-314-request-fifo-0073", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998922.918144871, "request_id": "load-0.5-seed-314-request-fifo-0074"}
+{"event": "dispatch", "time_s": 3998922.918747417, "request_id": "load-0.5-seed-314-request-fifo-0074", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998925.824721524, "request_id": "load-0.5-seed-314-request-fifo-0075"}
+{"event": "dispatch", "time_s": 3998926.970711062, "request_id": "load-0.5-seed-314-request-fifo-0075", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998968.797422878, "request_id": "load-0.5-seed-314-request-fifo-0076"}
+{"event": "dispatch", "time_s": 3998968.798064875, "request_id": "load-0.5-seed-314-request-fifo-0076", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998982.425701355, "request_id": "load-0.5-seed-314-request-fifo-0077"}
+{"event": "dispatch", "time_s": 3998982.426375205, "request_id": "load-0.5-seed-314-request-fifo-0077", "step": null, "new": true}
+{"event": "arrival", "time_s": 3998987.758418039, "request_id": "load-0.5-seed-314-request-fifo-0078"}
+{"event": "dispatch", "time_s": 3998987.758980178, "request_id": "load-0.5-seed-314-request-fifo-0078", "step": null, "new": true}
+{"event": "arrival", "time_s": 3999012.832203328, "request_id": "load-0.5-seed-314-request-fifo-0079"}
+{"event": "dispatch", "time_s": 3999012.832833914, "request_id": "load-0.5-seed-314-request-fifo-0079", "step": null, "new": true}
+{"event": "arrival", "time_s": 3999028.267302695, "request_id": "load-0.5-seed-314-request-fifo-0080"}
+{"event": "dispatch", "time_s": 3999028.267850403, "request_id": "load-0.5-seed-314-request-fifo-0080", "step": null, "new": true}
+{"event": "arrival", "time_s": 3999029.402112173, "request_id": "load-0.5-seed-314-request-fifo-0081"}
+{"event": "dispatch", "time_s": 3999031.863746301, "request_id": "load-0.5-seed-314-request-fifo-0081", "step": null, "new": true}
+{"event": "arrival", "time_s": 3999035.578880885, "request_id": "load-0.5-seed-314-request-fifo-0082"}
+{"event": "dispatch", "time_s": 3999035.579451656, "request_id": "load-0.5-seed-314-request-fifo-0082", "step": null, "new": true}
+{"event": "arrival", "time_s": 3999038.674666603, "request_id": "load-0.5-seed-314-request-fifo-0083"}
+{"event": "arrival", "time_s": 3999041.632233105, "request_id": "load-0.5-seed-314-request-fifo-0084"}
+{"event": "arrival", "time_s": 3999041.962075085, "request_id": "load-0.5-seed-314-request-fifo-0085"}
+{"event": "dispatch", "time_s": 3999047.126214675, "request_id": "load-0.5-seed-314-request-fifo-0083", "step": null, "new": true}
+{"event": "arrival", "time_s": 3999058.077913184, "request_id": "load-0.5-seed-314-request-fifo-0086"}
+{"event": "dispatch", "time_s": 3999059.242204186, "request_id": "load-0.5-seed-314-request-fifo-0084", "step": null, "new": true}
+{"event": "arrival", "time_s": 3999070.949743144, "request_id": "load-0.5-seed-314-request-fifo-0087"}
+{"event": "dispatch", "time_s": 3999071.386917718, "request_id": "load-0.5-seed-314-request-fifo-0085", "step": null, "new": true}
+{"event": "dispatch", "time_s": 3999075.396977443, "request_id": "load-0.5-seed-314-request-fifo-0086", "step": null, "new": true}
+{"event": "dispatch", "time_s": 3999078.921267537, "request_id": "load-0.5-seed-314-request-fifo-0087", "step": null, "new": true}
+{"event": "arrival", "time_s": 3999080.623497557, "request_id": "load-0.5-seed-314-request-fifo-0088"}
+{"event": "dispatch", "time_s": 3999082.430996225, "request_id": "load-0.5-seed-314-request-fifo-0088", "step": null, "new": true}
+{"event": "arrival", "time_s": 3999084.517624274, "request_id": "load-0.5-seed-314-request-fifo-0089"}
+{"event": "arrival", "time_s": 3999087.508192207, "request_id": "load-0.5-seed-314-request-fifo-0090"}
+{"event": "dispatch", "time_s": 3999094.05575164, "request_id": "load-0.5-seed-314-request-fifo-0089", "step": null, "new": true}
+{"event": "arrival", "time_s": 3999095.062715932, "request_id": "load-0.5-seed-314-request-fifo-0091"}
+{"event": "dispatch", "time_s": 3999098.068472947, "request_id": "load-0.5-seed-314-request-fifo-0090", "step": null, "new": true}
+{"event": "dispatch", "time_s": 3999101.590028873, "request_id": "load-0.5-seed-314-request-fifo-0091", "step": null, "new": true}
+{"event": "arrival", "time_s": 3999104.097114602, "request_id": "load-0.5-seed-314-request-fifo-0092"}
+{"event": "dispatch", "time_s": 3999105.104644132, "request_id": "load-0.5-seed-314-request-fifo-0092", "step": null, "new": true}
+{"event": "arrival", "time_s": 3999129.987176528, "request_id": "load-0.5-seed-314-request-fifo-0093"}
+{"event": "dispatch", "time_s": 3999129.987754628, "request_id": "load-0.5-seed-314-request-fifo-0093", "step": null, "new": true}
+{"event": "arrival", "time_s": 3999130.928809553, "request_id": "load-0.5-seed-314-request-fifo-0094"}
+{"event": "arrival", "time_s": 3999131.513113244, "request_id": "load-0.5-seed-314-request-fifo-0095"}
+{"event": "arrival", "time_s": 3999135.901175013, "request_id": "load-0.5-seed-314-request-fifo-0096"}
+{"event": "dispatch", "time_s": 3999141.637508428, "request_id": "load-0.5-seed-314-request-fifo-0094", "step": null, "new": true}
+{"event": "arrival", "time_s": 3999141.921650861, "request_id": "load-0.5-seed-314-request-fifo-0097"}
+{"event": "dispatch", "time_s": 3999153.783585318, "request_id": "load-0.5-seed-314-request-fifo-0095", "step": null, "new": true}
+{"event": "arrival", "time_s": 3999156.663606164, "request_id": "load-0.5-seed-314-request-fifo-0098"}
+{"event": "arrival", "time_s": 3999156.849305261, "request_id": "load-0.5-seed-314-request-fifo-0099"}
+{"event": "dispatch", "time_s": 3999157.795625879, "request_id": "load-0.5-seed-314-request-fifo-0096", "step": null, "new": true}
+{"event": "dispatch", "time_s": 3999161.321293151, "request_id": "load-0.5-seed-314-request-fifo-0097", "step": null, "new": true}
+{"event": "dispatch", "time_s": 3999164.834865054, "request_id": "load-0.5-seed-314-request-fifo-0098", "step": null, "new": true}
+{"event": "dispatch", "time_s": 3999168.339501848, "request_id": "load-0.5-seed-314-request-fifo-0099", "step": null, "new": true}

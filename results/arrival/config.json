@@ -1,0 +1,25 @@
+{
+  "input_sha256": "7b747838a26b21130e7eccd0827bb1ce5c1fbaa6cdc079b135610b7b99266492",
+  "reference_case_sha256": "621d301d8e96a920205c083d633b13a2764103a3f65cf5436ef90ffcc03ee371",
+  "frames": 17,
+  "steps": 8,
+  "shapes_wh": {
+    "A": [
+      320,
+      192
+    ],
+    "C": [
+      1248,
+      704
+    ]
+  },
+  "seeds": {
+    "A": 177,
+    "C": 42
+  },
+  "model": "<WAN_ROOT>/converted",
+  "dtype": "torch.bfloat16",
+  "cpu_offload": true,
+  "cfg": 5.0,
+  "solver": "unipc"
+}

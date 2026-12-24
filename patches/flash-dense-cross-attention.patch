@@ -1,0 +1,29 @@
+diff --git a/vllm_omni/diffusion/attention/backends/flash_attn.py b/vllm_omni/diffusion/attention/backends/flash_attn.py
+--- a/vllm_omni/diffusion/attention/backends/flash_attn.py
++++ b/vllm_omni/diffusion/attention/backends/flash_attn.py
+@@ -91,7 +91,10 @@ class FlashAttentionImpl(AttentionImpl):
+         )
+ 
+         batch_size, q_len = query.size()[:2]
+-        cu_seqlens = torch.arange(0, (batch_size + 1) * q_len, step=q_len, dtype=torch.int32, device=query.device)
++        k_len = key.size(1)
++        batch_offsets = torch.arange(batch_size + 1, dtype=torch.int32, device=query.device)
++        cu_seqlens_q = batch_offsets * q_len
++        cu_seqlens_k = batch_offsets * k_len
+         # b s ... -> (b s) ...
+         query = query.flatten(0, 1)
+         key = key.flatten(0, 1)
+@@ -101,10 +104,10 @@ class FlashAttentionImpl(AttentionImpl):
+             q=query,
+             k=key,
+             v=value,
+-            cu_seqlens_q=cu_seqlens,
+-            cu_seqlens_k=cu_seqlens,
++            cu_seqlens_q=cu_seqlens_q,
++            cu_seqlens_k=cu_seqlens_k,
+             max_seqlen_q=q_len,
+-            max_seqlen_k=q_len,
++            max_seqlen_k=k_len,
+             causal=self.causal,
+             softmax_scale=self.softmax_scale,
+         )

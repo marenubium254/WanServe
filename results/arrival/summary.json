@@ -1,0 +1,48 @@
+{
+  "fifo": {
+    "dispatch_order": [
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+    ],
+    "preview_latency_s": 11.984238744247705,
+    "large_latency_s": 12.012613852974027,
+    "a_after_c_s": 4.004920437000692
+  },
+  "preempt": {
+    "dispatch_order": [
+      "C",
+      "C",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C"
+    ],
+    "preview_latency_s": 3.7667635306715965,
+    "large_latency_s": 15.01791487261653,
+    "a_after_c_s": 4.004627117887139
+  }
+}
