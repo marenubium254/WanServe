@@ -2,3 +2,11 @@ __pycache__/
 *.pyc
 .gpu.lock
 runs/
+
+*.log
+.env
+.env.*
+*-job/
+.venv/
+*.safetensors
+*.pt

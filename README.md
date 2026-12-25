@@ -1,5 +1,30 @@
 # WanServe
 
+**视频扩散推理中，暂停正在生成的长视频，能让预览请求更快返回吗？**
+
+在单卡 A800 80 GB 上，基于 [vLLM-Omni](https://github.com/vllm-project/vllm-omni) 0.20.0 和 Wan2.2-TI2V-5B 对比四种调度策略。两档负载、三个随机种子共形成六条到达轨迹。每条轨迹按四种策略各运行一次，合计 **2,400 次请求，零失败，48 次抢占**。
+
+| 引擎级比较 | 预览请求 P95 变化 | 大分辨率请求 P95 变化 |
+| --- | ---: | ---: |
+| 限次抢占相对分步 FIFO | −11.53 至 −0.42 秒 | +2.20 至 +4.06 秒 |
+| 限次抢占相对非抢占短请求优先 | −0.16 至 +0.08 秒 | -0.18 至 +0.67 秒 |
+
+表中每个值来自同一轨迹的两次运行，负值代表延迟降低。**仅调整等待队列顺序就获得了大部分预览延迟收益。** 运行中抢占相对短请求优先的额外收益随轨迹变化。结论限于下述单卡、固定步数和请求组合，API 编码开销另行测量。
+
+[调度器](wanserve_scheduler.py) · [请求状态](wanserve_pipeline.py) · [正式复测](#单卡正式复测) · [原始数据](results/formal-20261223) · [同步 API](api_bench)
+
+## 本地核验（无需 GPU）
+
+在仓库根目录使用 Python 3.10+ 运行，仅依赖标准库。
+
+```bash
+python verify_results.py
+```
+
+脚本核对到达轨迹、逐请求延迟、P95、吞吐、调度事件与显存峰值，输出各对照组的差值范围。它读取已保存的实验数据，不加载模型。
+
+## 调度过程
+
 Wan2.2-TI2V-5B 在单张 A800 上的去噪步级抢占与恢复实验。调度器一次只运行一个请求。大分辨率请求 C 完成至少两步后，可以在还有至少两步待执行时暂停一次，让预览请求 A 先完成。C 的 latent、时间步和 UniPC 历史保存在同一个 Worker 进程中，随后从下一步恢复。
 
 | 请求 | 分辨率 | 帧数 | 去噪步数 |
@@ -9,7 +34,21 @@ Wan2.2-TI2V-5B 在单张 A800 上的去噪步级抢占与恢复实验。调度�
 
 两组都使用 BF16、CPU offload 和单卡合批 CFG。不同请求使用不同的提示词及固定噪声。相同请求在不同对照中复用这些输入。
 
-## 运行
+## GPU 复现实验
+
+运行脚本要求 Linux、Bash、Git、flock、FFmpeg 和 NVIDIA GPU。启动前检查至少 65,000 MiB 可用显存。仓库提供实验代码、补丁与结果，模型权重、Python 环境和原始输入需自行准备。
+
+```text
+$WAN_ROOT/
+├── .venv/bin/python
+├── converted/                    # Wan2.2-TI2V-5B
+└── compare-320x192-17f-8step/
+    ├── input.png                 # 首帧
+    └── case.json                 # prompt 与 negative_prompt 两个字符串字段
+```
+
+原始输入的 SHA-256 见 [审计配置](results/audit/config.json)。用自备图片和提示词可以复跑调度流程，输出与时延可能不同。请使用新的运行名。正式复测会更新工作区 README 和结果目录，分享前请检查本机路径与设备标识。
+
 
 在放有项目源码的 Linux 目录内运行。部署目录应包含 vLLM-Omni 0.20.0 的 `.venv`、`converted/` 模型和 `compare-320x192-17f-8step/` 中的基准首帧。脚本在每个输出目录里建立独立的 vLLM-Omni 源码副本，并应用当前部署所需的 FlashAttention 修正和 Wan 分步补丁。
 
@@ -18,6 +57,8 @@ export WAN_ROOT=/path/to/wan-omni-cu12-smoke
 export WAN_GPU=GPU-your-available-device-uuid
 bash run.sh runs/audit
 bash run.sh runs/timed --timed
+# 可选：完整的 24 轮测试
+bash run-formal.sh local-repro
 ```
 
 - **正确性**　先各自连续分步执行 A 和 C，再在同一个 Worker 内执行 C 的前 2 步、A 的 8 步、C 的后 6 步。逐项比较正负预测、合并预测、每步 latent 和解码视频张量。验证每个请求只编码、解码一次，暂停后从缓存状态恢复。代表视频通过 FFmpeg 解码并核对帧数。

@@ -75,7 +75,7 @@ def render(result, relative):
     lines = [
         "## 同步视频 API 端到端对照",
         "",
-        "在 yyh 上使用同一张 A800 和 vLLM-Omni 0.20.0 的 `POST /v1/videos/sync` 重放名义负载 0.8、"
+        "使用同一张 A800 和 vLLM-Omni 0.20.0 的 `POST /v1/videos/sync` 重放名义负载 0.8、"
         "种子 42 的 100 条请求。服务端与客户端通过本机回环地址通信。整请求 FIFO 对照复用 70 条 A、"
         "30 条 C 的原始顺序和计划到达偏移，保留 BF16、eager、CPU offload 和 CFG 合批。"
         "Worker 用同样的 CPU 随机数代码重建初始噪声，每条请求校验 8 次合批 CFG 调用。"
@@ -132,7 +132,7 @@ def render(result, relative):
         "",
         "### 复现",
         "",
-        "在 yyh 上的 WanServe 目录，设置 `WAN_ROOT` 和 `WAN_GPU` 后运行以下命令。",
+        "在 WanServe 目录，设置 `WAN_ROOT` 和 `WAN_GPU` 后运行以下命令。",
         "",
         "```bash",
         "bash api_bench/run.sh runs/api-sync-repro",

@@ -116,7 +116,7 @@ def render(rows, evidence):
     lines = [
         "## 单卡正式复测",
         "",
-        "同一张 yyh A800 80GB PCIe 上完成 24 轮。两档名义负载均使用种子 42、123 和 314，"
+        "同一张 A800 80GB PCIe 上完成 24 轮。两档名义负载均使用种子 42、123 和 314，"
         f"每轮 70 条预览 A、30 条大请求 C。共提交 2,400 条，成功 {2400 - failed:,} 条，失败 {failed} 条。"
         f"共触发 {pauses} 次抢占。整请求与分步路径在预热后通过了解码张量逐元素校验。",
         "",
@@ -209,7 +209,7 @@ def publish(root, workspace):
     evidence = workspace / "results" / root.name
     if evidence.resolve() != root.resolve():
         evidence.mkdir(parents=True, exist_ok=True)
-        for name in ("summary.json", "calibration.json", "gpu.csv", "run.log"):
+        for name in ("summary.json", "calibration.json", "gpu.csv"):
             shutil.copy2(root / name, evidence / name)
         for load in LOADS:
             for seed in SEEDS:

@@ -94,7 +94,7 @@ def render(fifo, priority, result, prefix, fifo_prefix, engine_prefix):
     lines = [
         "## 同步 API 非抢占短请求优先",
         "",
-        "在 yyh 的同一张 A800 上，使用相同 vLLM-Omni 同步视频 API 重放名义负载 0.8、种子 42 的原轨迹。"
+        "在同一张 A800 上，使用相同 vLLM-Omni 同步视频 API 重放名义负载 0.8、种子 42 的原轨迹。"
         "两轮各 100 个请求，70 个 A、30 个 C，全部成功。两轮均以整请求执行，仅在空闲时改变队列选择。"
         f"短请求优先触发 {count['promotions']} 次等待队列提升，共有 {count['overtaken_large_requests']} 个长请求被超越，"
         "逐条验证了每个长请求最多被超越一次，执行中的请求持续到模型完成。",
