@@ -1,0 +1,624 @@
+{"event": "queued", "id": "video_sync-bbea159c7c27a9bf", "time_s": 4118605.417476007}
+{"event": "dispatch", "id": "video_sync-bbea159c7c27a9bf", "time_s": 4118605.418125085}
+{"event": "model_start", "id": "video_sync-bbea159c7c27a9bf", "time_s": 4118605.42449386}
+{"event": "model_end", "id": "video_sync-bbea159c7c27a9bf", "time_s": 4118616.049233668, "cfg_hits": 8}
+{"event": "encode_start", "id": "video_sync-bbea159c7c27a9bf", "time_s": 4118617.035867831}
+{"event": "encode_end", "id": "video_sync-bbea159c7c27a9bf", "time_s": 4118617.411842232}
+{"event": "queued", "id": "video_sync-8cf8f3fde0882813", "time_s": 4118617.533208408}
+{"event": "dispatch", "id": "video_sync-8cf8f3fde0882813", "time_s": 4118617.533879163}
+{"event": "model_start", "id": "video_sync-8cf8f3fde0882813", "time_s": 4118617.572535769}
+{"event": "model_end", "id": "video_sync-8cf8f3fde0882813", "time_s": 4118629.034013875, "cfg_hits": 8}
+{"event": "encode_start", "id": "video_sync-8cf8f3fde0882813", "time_s": 4118630.13226501}
+{"event": "encode_end", "id": "video_sync-8cf8f3fde0882813", "time_s": 4118653.183241082}
+{"event": "queued", "id": "video_sync-bd591abee527aa08", "time_s": 4118653.348753991}
+{"event": "dispatch", "id": "video_sync-bd591abee527aa08", "time_s": 4118653.349280728}
+{"event": "model_start", "id": "video_sync-bd591abee527aa08", "time_s": 4118653.357427011}
+{"event": "model_end", "id": "video_sync-bd591abee527aa08", "time_s": 4118657.634673616, "cfg_hits": 8}
+{"event": "encode_start", "id": "video_sync-bd591abee527aa08", "time_s": 4118657.682145813}
+{"event": "encode_end", "id": "video_sync-bd591abee527aa08", "time_s": 4118657.751175296}
+{"event": "queued", "id": "video_sync-9537bc45fc92a5e7", "time_s": 4118657.901971337}
+{"event": "dispatch", "id": "video_sync-9537bc45fc92a5e7", "time_s": 4118657.902705178}
+{"event": "model_start", "id": "video_sync-9537bc45fc92a5e7", "time_s": 4118657.930857416}
+{"event": "model_end", "id": "video_sync-9537bc45fc92a5e7", "time_s": 4118669.427233979, "cfg_hits": 8}
+{"event": "encode_start", "id": "video_sync-9537bc45fc92a5e7", "time_s": 4118675.778405044}
+{"event": "encode_end", "id": "video_sync-9537bc45fc92a5e7", "time_s": 4118689.72255117}
+{"event": "queued", "id": "video_sync-80cb9d4c91c1626f", "time_s": 4118689.896272386}
+{"event": "dispatch", "id": "video_sync-80cb9d4c91c1626f", "time_s": 4118689.896770529}
+{"event": "model_start", "id": "video_sync-80cb9d4c91c1626f", "time_s": 4118689.903855257}
+{"event": "queued", "id": "video_sync-b8d3388cdb9dd7c5", "time_s": 4118691.690669549}
+{"event": "model_end", "id": "video_sync-80cb9d4c91c1626f", "time_s": 4118694.178912846, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-b8d3388cdb9dd7c5", "time_s": 4118694.232627118}
+{"event": "model_start", "id": "video_sync-b8d3388cdb9dd7c5", "time_s": 4118694.236498646}
+{"event": "encode_start", "id": "video_sync-80cb9d4c91c1626f", "time_s": 4118694.25342305}
+{"event": "encode_end", "id": "video_sync-80cb9d4c91c1626f", "time_s": 4118694.318463245}
+{"event": "model_end", "id": "video_sync-b8d3388cdb9dd7c5", "time_s": 4118698.020996053, "cfg_hits": 8}
+{"event": "encode_start", "id": "video_sync-b8d3388cdb9dd7c5", "time_s": 4118698.062702802}
+{"event": "encode_end", "id": "video_sync-b8d3388cdb9dd7c5", "time_s": 4118698.129257588}
+{"event": "queued", "id": "video_sync-9c6650305bd78665", "time_s": 4118713.58994819}
+{"event": "dispatch", "id": "video_sync-9c6650305bd78665", "time_s": 4118713.590668559}
+{"event": "model_start", "id": "video_sync-9c6650305bd78665", "time_s": 4118713.64122769}
+{"event": "model_end", "id": "video_sync-9c6650305bd78665", "time_s": 4118725.195233352, "cfg_hits": 8}
+{"event": "encode_start", "id": "video_sync-9c6650305bd78665", "time_s": 4118732.787755767}
+{"event": "queued", "id": "video_sync-8588f5900d8c1170", "time_s": 4118732.787922322}
+{"event": "dispatch", "id": "video_sync-8588f5900d8c1170", "time_s": 4118732.788484856}
+{"event": "queued", "id": "video_sync-9bbef145c5a6d751", "time_s": 4118732.789843419}
+{"event": "model_start", "id": "video_sync-8588f5900d8c1170", "time_s": 4118732.808319109}
+{"event": "model_end", "id": "video_sync-8588f5900d8c1170", "time_s": 4118737.174786373, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-9bbef145c5a6d751", "time_s": 4118737.222687232}
+{"event": "model_start", "id": "video_sync-9bbef145c5a6d751", "time_s": 4118737.22735095}
+{"event": "model_end", "id": "video_sync-9bbef145c5a6d751", "time_s": 4118741.158582675, "cfg_hits": 8}
+{"event": "encode_end", "id": "video_sync-9c6650305bd78665", "time_s": 4118747.450399786}
+{"event": "encode_start", "id": "video_sync-8588f5900d8c1170", "time_s": 4118747.454599711}
+{"event": "encode_end", "id": "video_sync-8588f5900d8c1170", "time_s": 4118747.501776694}
+{"event": "encode_start", "id": "video_sync-9bbef145c5a6d751", "time_s": 4118747.502237488}
+{"event": "encode_end", "id": "video_sync-9bbef145c5a6d751", "time_s": 4118747.54493449}
+{"event": "queued", "id": "video_sync-a8fbd73c64c92914", "time_s": 4118747.555350379}
+{"event": "dispatch", "id": "video_sync-a8fbd73c64c92914", "time_s": 4118747.555791294}
+{"event": "queued", "id": "video_sync-b7a43a2c4fc34625", "time_s": 4118747.559783891}
+{"event": "model_start", "id": "video_sync-a8fbd73c64c92914", "time_s": 4118747.565968105}
+{"event": "model_end", "id": "video_sync-a8fbd73c64c92914", "time_s": 4118751.379056543, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-b7a43a2c4fc34625", "time_s": 4118751.411922351}
+{"event": "model_start", "id": "video_sync-b7a43a2c4fc34625", "time_s": 4118751.415245867}
+{"event": "encode_start", "id": "video_sync-a8fbd73c64c92914", "time_s": 4118751.421716668}
+{"event": "encode_end", "id": "video_sync-a8fbd73c64c92914", "time_s": 4118751.480116339}
+{"event": "model_end", "id": "video_sync-b7a43a2c4fc34625", "time_s": 4118755.166548436, "cfg_hits": 8}
+{"event": "encode_start", "id": "video_sync-b7a43a2c4fc34625", "time_s": 4118755.200401938}
+{"event": "encode_end", "id": "video_sync-b7a43a2c4fc34625", "time_s": 4118755.269312919}
+{"event": "queued", "id": "video_sync-b4816b444a757b09", "time_s": 4118763.17832464}
+{"event": "dispatch", "id": "video_sync-b4816b444a757b09", "time_s": 4118763.17898436}
+{"event": "model_start", "id": "video_sync-b4816b444a757b09", "time_s": 4118763.204952078}
+{"event": "queued", "id": "video_sync-bf20cb6de1265d7b", "time_s": 4118767.845386453}
+{"event": "queued", "id": "video_sync-9d605b7187af89e4", "time_s": 4118770.212178767}
+{"event": "queued", "id": "video_sync-95a4970efe0d6162", "time_s": 4118772.377180073}
+{"event": "model_end", "id": "video_sync-b4816b444a757b09", "time_s": 4118774.783429379, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-bf20cb6de1265d7b", "time_s": 4118775.136758664}
+{"event": "model_start", "id": "video_sync-bf20cb6de1265d7b", "time_s": 4118775.140340721}
+{"event": "encode_start", "id": "video_sync-b4816b444a757b09", "time_s": 4118776.638764714}
+{"event": "model_end", "id": "video_sync-bf20cb6de1265d7b", "time_s": 4118780.858285076, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-9d605b7187af89e4", "time_s": 4118780.890873212}
+{"event": "model_start", "id": "video_sync-9d605b7187af89e4", "time_s": 4118780.925085693}
+{"event": "encode_end", "id": "video_sync-b4816b444a757b09", "time_s": 4118791.333691687}
+{"event": "encode_start", "id": "video_sync-bf20cb6de1265d7b", "time_s": 4118791.339320319}
+{"event": "encode_end", "id": "video_sync-bf20cb6de1265d7b", "time_s": 4118791.390154739}
+{"event": "queued", "id": "video_sync-9764f26bacc02a90", "time_s": 4118791.400221111}
+{"event": "queued", "id": "video_sync-841110330e8838c8", "time_s": 4118791.405185585}
+{"event": "queued", "id": "video_sync-a12810f7fb96df59", "time_s": 4118791.407781835}
+{"event": "model_end", "id": "video_sync-9d605b7187af89e4", "time_s": 4118792.594525444, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-95a4970efe0d6162", "time_s": 4118793.103827385}
+{"event": "model_start", "id": "video_sync-95a4970efe0d6162", "time_s": 4118793.137249683}
+{"event": "encode_start", "id": "video_sync-9d605b7187af89e4", "time_s": 4118793.356276132}
+{"event": "encode_end", "id": "video_sync-9d605b7187af89e4", "time_s": 4118794.362997367}
+{"event": "queued", "id": "video_sync-b347d20f8c68d5cf", "time_s": 4118805.129269129}
+{"event": "model_end", "id": "video_sync-95a4970efe0d6162", "time_s": 4118805.20477895, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-9764f26bacc02a90", "time_s": 4118805.5781325}
+{"event": "model_start", "id": "video_sync-9764f26bacc02a90", "time_s": 4118805.585770024}
+{"event": "encode_start", "id": "video_sync-95a4970efe0d6162", "time_s": 4118805.827123935}
+{"event": "encode_end", "id": "video_sync-95a4970efe0d6162", "time_s": 4118806.834339225}
+{"event": "queued", "id": "video_sync-98b89d70d9d1c8b8", "time_s": 4118808.982645272}
+{"event": "model_end", "id": "video_sync-9764f26bacc02a90", "time_s": 4118809.915211508, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-841110330e8838c8", "time_s": 4118809.956207484}
+{"event": "model_start", "id": "video_sync-841110330e8838c8", "time_s": 4118809.960034894}
+{"event": "encode_start", "id": "video_sync-9764f26bacc02a90", "time_s": 4118809.974811453}
+{"event": "encode_end", "id": "video_sync-9764f26bacc02a90", "time_s": 4118810.034478035}
+{"event": "queued", "id": "video_sync-a795c4cab854c64b", "time_s": 4118810.868459326}
+{"event": "model_end", "id": "video_sync-841110330e8838c8", "time_s": 4118813.73871831, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-a12810f7fb96df59", "time_s": 4118813.773081121}
+{"event": "model_start", "id": "video_sync-a12810f7fb96df59", "time_s": 4118813.776502267}
+{"event": "encode_start", "id": "video_sync-841110330e8838c8", "time_s": 4118813.781921299}
+{"event": "encode_end", "id": "video_sync-841110330e8838c8", "time_s": 4118813.84212412}
+{"event": "model_end", "id": "video_sync-a12810f7fb96df59", "time_s": 4118817.658860041, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-b347d20f8c68d5cf", "time_s": 4118817.706332193}
+{"event": "encode_start", "id": "video_sync-a12810f7fb96df59", "time_s": 4118817.721323761}
+{"event": "model_start", "id": "video_sync-b347d20f8c68d5cf", "time_s": 4118817.736452051}
+{"event": "encode_end", "id": "video_sync-a12810f7fb96df59", "time_s": 4118817.779871074}
+{"event": "model_end", "id": "video_sync-b347d20f8c68d5cf", "time_s": 4118829.308299711, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-98b89d70d9d1c8b8", "time_s": 4118829.744184917}
+{"event": "model_start", "id": "video_sync-98b89d70d9d1c8b8", "time_s": 4118829.75229185}
+{"event": "encode_start", "id": "video_sync-b347d20f8c68d5cf", "time_s": 4118829.985185114}
+{"event": "encode_end", "id": "video_sync-b347d20f8c68d5cf", "time_s": 4118833.09427246}
+{"event": "model_end", "id": "video_sync-98b89d70d9d1c8b8", "time_s": 4118834.329148747, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-a795c4cab854c64b", "time_s": 4118834.37864598}
+{"event": "model_start", "id": "video_sync-a795c4cab854c64b", "time_s": 4118834.384735966}
+{"event": "encode_start", "id": "video_sync-98b89d70d9d1c8b8", "time_s": 4118834.386110445}
+{"event": "encode_end", "id": "video_sync-98b89d70d9d1c8b8", "time_s": 4118834.447940099}
+{"event": "model_end", "id": "video_sync-a795c4cab854c64b", "time_s": 4118838.402168813, "cfg_hits": 8}
+{"event": "encode_start", "id": "video_sync-a795c4cab854c64b", "time_s": 4118838.455804286}
+{"event": "encode_end", "id": "video_sync-a795c4cab854c64b", "time_s": 4118838.521881833}
+{"event": "queued", "id": "video_sync-8b5b82eb670f902d", "time_s": 4118856.760955402}
+{"event": "dispatch", "id": "video_sync-8b5b82eb670f902d", "time_s": 4118856.761643435}
+{"event": "model_start", "id": "video_sync-8b5b82eb670f902d", "time_s": 4118856.792470918}
+{"event": "queued", "id": "video_sync-851186221535d782", "time_s": 4118862.20303879}
+{"event": "queued", "id": "video_sync-a5ac774b720f3329", "time_s": 4118862.896180634}
+{"event": "queued", "id": "video_sync-9a30406ccca9de81", "time_s": 4118863.263559098}
+{"event": "queued", "id": "video_sync-9f38790b9003dc44", "time_s": 4118864.150153029}
+{"event": "model_end", "id": "video_sync-8b5b82eb670f902d", "time_s": 4118868.377463747, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-851186221535d782", "time_s": 4118868.843055788}
+{"event": "model_start", "id": "video_sync-851186221535d782", "time_s": 4118868.87406681}
+{"event": "encode_start", "id": "video_sync-8b5b82eb670f902d", "time_s": 4118869.122616257}
+{"event": "encode_end", "id": "video_sync-8b5b82eb670f902d", "time_s": 4118870.083014473}
+{"event": "queued", "id": "video_sync-87964d3f1e5867db", "time_s": 4118871.690151085}
+{"event": "model_end", "id": "video_sync-851186221535d782", "time_s": 4118880.971799677, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-a5ac774b720f3329", "time_s": 4118881.552300062}
+{"event": "model_start", "id": "video_sync-a5ac774b720f3329", "time_s": 4118881.568549777}
+{"event": "encode_start", "id": "video_sync-851186221535d782", "time_s": 4118881.829262412}
+{"event": "encode_end", "id": "video_sync-851186221535d782", "time_s": 4118882.781262026}
+{"event": "queued", "id": "video_sync-b6a9d2806420fa4f", "time_s": 4118883.703668086}
+{"event": "model_end", "id": "video_sync-a5ac774b720f3329", "time_s": 4118886.447852692, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-9a30406ccca9de81", "time_s": 4118886.485310631}
+{"event": "model_start", "id": "video_sync-9a30406ccca9de81", "time_s": 4118886.489191863}
+{"event": "encode_start", "id": "video_sync-a5ac774b720f3329", "time_s": 4118886.493549331}
+{"event": "encode_end", "id": "video_sync-a5ac774b720f3329", "time_s": 4118886.551369922}
+{"event": "queued", "id": "video_sync-92ab1985dd88fa27", "time_s": 4118887.893081495}
+{"event": "queued", "id": "video_sync-be75760d7f3f3cc3", "time_s": 4118888.368521142}
+{"event": "model_end", "id": "video_sync-9a30406ccca9de81", "time_s": 4118890.259062119, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-9f38790b9003dc44", "time_s": 4118890.284827078}
+{"event": "model_start", "id": "video_sync-9f38790b9003dc44", "time_s": 4118890.287414499}
+{"event": "encode_start", "id": "video_sync-9a30406ccca9de81", "time_s": 4118890.29466885}
+{"event": "encode_end", "id": "video_sync-9a30406ccca9de81", "time_s": 4118890.352449257}
+{"event": "queued", "id": "video_sync-a9182a01afd535ee", "time_s": 4118892.061219951}
+{"event": "model_end", "id": "video_sync-9f38790b9003dc44", "time_s": 4118894.067427575, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-87964d3f1e5867db", "time_s": 4118894.093105224}
+{"event": "model_start", "id": "video_sync-87964d3f1e5867db", "time_s": 4118894.096647005}
+{"event": "encode_start", "id": "video_sync-9f38790b9003dc44", "time_s": 4118894.102590982}
+{"event": "encode_end", "id": "video_sync-9f38790b9003dc44", "time_s": 4118894.161624658}
+{"event": "model_end", "id": "video_sync-87964d3f1e5867db", "time_s": 4118897.861754039, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-b6a9d2806420fa4f", "time_s": 4118897.885160046}
+{"event": "encode_start", "id": "video_sync-87964d3f1e5867db", "time_s": 4118897.900715492}
+{"event": "model_start", "id": "video_sync-b6a9d2806420fa4f", "time_s": 4118897.904909229}
+{"event": "encode_end", "id": "video_sync-87964d3f1e5867db", "time_s": 4118897.959637175}
+{"event": "model_end", "id": "video_sync-b6a9d2806420fa4f", "time_s": 4118909.484720301, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-92ab1985dd88fa27", "time_s": 4118909.893718326}
+{"event": "model_start", "id": "video_sync-92ab1985dd88fa27", "time_s": 4118909.921909451}
+{"event": "encode_start", "id": "video_sync-b6a9d2806420fa4f", "time_s": 4118910.17014765}
+{"event": "encode_end", "id": "video_sync-b6a9d2806420fa4f", "time_s": 4118911.130693086}
+{"event": "model_end", "id": "video_sync-92ab1985dd88fa27", "time_s": 4118922.036112961, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-be75760d7f3f3cc3", "time_s": 4118922.538867638}
+{"event": "model_start", "id": "video_sync-be75760d7f3f3cc3", "time_s": 4118922.55448954}
+{"event": "encode_start", "id": "video_sync-92ab1985dd88fa27", "time_s": 4118922.834432383}
+{"event": "encode_end", "id": "video_sync-92ab1985dd88fa27", "time_s": 4118923.787435416}
+{"event": "model_end", "id": "video_sync-be75760d7f3f3cc3", "time_s": 4118927.093433513, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-a9182a01afd535ee", "time_s": 4118927.136053187}
+{"event": "encode_start", "id": "video_sync-be75760d7f3f3cc3", "time_s": 4118927.146942498}
+{"event": "model_start", "id": "video_sync-a9182a01afd535ee", "time_s": 4118927.163446883}
+{"event": "encode_end", "id": "video_sync-be75760d7f3f3cc3", "time_s": 4118927.20679517}
+{"event": "queued", "id": "video_sync-8f155812bb1c3a19", "time_s": 4118934.428392852}
+{"event": "model_end", "id": "video_sync-a9182a01afd535ee", "time_s": 4118938.71208408, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-8f155812bb1c3a19", "time_s": 4118939.133042318}
+{"event": "model_start", "id": "video_sync-8f155812bb1c3a19", "time_s": 4118939.140661313}
+{"event": "encode_start", "id": "video_sync-a9182a01afd535ee", "time_s": 4118939.46253879}
+{"event": "encode_end", "id": "video_sync-a9182a01afd535ee", "time_s": 4118940.423207796}
+{"event": "queued", "id": "video_sync-be6d8f672903d62b", "time_s": 4118940.461158204}
+{"event": "model_end", "id": "video_sync-8f155812bb1c3a19", "time_s": 4118943.66024071, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-be6d8f672903d62b", "time_s": 4118943.704423649}
+{"event": "encode_start", "id": "video_sync-8f155812bb1c3a19", "time_s": 4118943.714873089}
+{"event": "model_start", "id": "video_sync-be6d8f672903d62b", "time_s": 4118943.729154214}
+{"event": "encode_end", "id": "video_sync-8f155812bb1c3a19", "time_s": 4118943.77419476}
+{"event": "model_end", "id": "video_sync-be6d8f672903d62b", "time_s": 4118955.335961728, "cfg_hits": 8}
+{"event": "encode_start", "id": "video_sync-be6d8f672903d62b", "time_s": 4118956.131886585}
+{"event": "encode_end", "id": "video_sync-be6d8f672903d62b", "time_s": 4118957.202526707}
+{"event": "queued", "id": "video_sync-92cf41325c6872c5", "time_s": 4118967.233674775}
+{"event": "dispatch", "id": "video_sync-92cf41325c6872c5", "time_s": 4118967.234302116}
+{"event": "model_start", "id": "video_sync-92cf41325c6872c5", "time_s": 4118967.242449149}
+{"event": "model_end", "id": "video_sync-92cf41325c6872c5", "time_s": 4118971.516260255, "cfg_hits": 8}
+{"event": "encode_start", "id": "video_sync-92cf41325c6872c5", "time_s": 4118971.558907436}
+{"event": "encode_end", "id": "video_sync-92cf41325c6872c5", "time_s": 4118971.627412625}
+{"event": "queued", "id": "video_sync-81399b2b8a7dfa92", "time_s": 4118982.287462077}
+{"event": "dispatch", "id": "video_sync-81399b2b8a7dfa92", "time_s": 4118982.287932561}
+{"event": "model_start", "id": "video_sync-81399b2b8a7dfa92", "time_s": 4118982.293231458}
+{"event": "queued", "id": "video_sync-8d830491f3a0901e", "time_s": 4118982.368150852}
+{"event": "model_end", "id": "video_sync-81399b2b8a7dfa92", "time_s": 4118986.089647509, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-8d830491f3a0901e", "time_s": 4118986.113622486}
+{"event": "model_start", "id": "video_sync-8d830491f3a0901e", "time_s": 4118986.11705713}
+{"event": "encode_start", "id": "video_sync-81399b2b8a7dfa92", "time_s": 4118986.122631392}
+{"event": "encode_end", "id": "video_sync-81399b2b8a7dfa92", "time_s": 4118986.18204407}
+{"event": "model_end", "id": "video_sync-8d830491f3a0901e", "time_s": 4118989.919464061, "cfg_hits": 8}
+{"event": "encode_start", "id": "video_sync-8d830491f3a0901e", "time_s": 4118989.950974306}
+{"event": "encode_end", "id": "video_sync-8d830491f3a0901e", "time_s": 4118990.016990639}
+{"event": "queued", "id": "video_sync-be9c31e86babd68e", "time_s": 4118992.106497971}
+{"event": "dispatch", "id": "video_sync-be9c31e86babd68e", "time_s": 4118992.106968778}
+{"event": "model_start", "id": "video_sync-be9c31e86babd68e", "time_s": 4118992.112142178}
+{"event": "model_end", "id": "video_sync-be9c31e86babd68e", "time_s": 4118995.880456807, "cfg_hits": 8}
+{"event": "encode_start", "id": "video_sync-be9c31e86babd68e", "time_s": 4118995.912512149}
+{"event": "encode_end", "id": "video_sync-be9c31e86babd68e", "time_s": 4118995.985981112}
+{"event": "queued", "id": "video_sync-a10ce6e0cbdc6678", "time_s": 4119000.850802866}
+{"event": "dispatch", "id": "video_sync-a10ce6e0cbdc6678", "time_s": 4119000.851385784}
+{"event": "model_start", "id": "video_sync-a10ce6e0cbdc6678", "time_s": 4119000.85863583}
+{"event": "model_end", "id": "video_sync-a10ce6e0cbdc6678", "time_s": 4119004.632851731, "cfg_hits": 8}
+{"event": "encode_start", "id": "video_sync-a10ce6e0cbdc6678", "time_s": 4119004.664802426}
+{"event": "encode_end", "id": "video_sync-a10ce6e0cbdc6678", "time_s": 4119004.733725064}
+{"event": "queued", "id": "video_sync-800019160bbecb16", "time_s": 4119006.750358142}
+{"event": "dispatch", "id": "video_sync-800019160bbecb16", "time_s": 4119006.750808876}
+{"event": "model_start", "id": "video_sync-800019160bbecb16", "time_s": 4119006.780515667}
+{"event": "queued", "id": "video_sync-9973f8802bf461f6", "time_s": 4119009.095807847}
+{"event": "queued", "id": "video_sync-8a1c2cf0aa6484c8", "time_s": 4119016.934523284}
+{"event": "queued", "id": "video_sync-a2638dcce6c2f807", "time_s": 4119017.807808502}
+{"event": "model_end", "id": "video_sync-800019160bbecb16", "time_s": 4119018.381192331, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-9973f8802bf461f6", "time_s": 4119018.796985764}
+{"event": "model_start", "id": "video_sync-9973f8802bf461f6", "time_s": 4119018.801457707}
+{"event": "encode_start", "id": "video_sync-800019160bbecb16", "time_s": 4119019.074920627}
+{"event": "encode_end", "id": "video_sync-800019160bbecb16", "time_s": 4119020.033245627}
+{"event": "queued", "id": "video_sync-ac9d955701a81cd4", "time_s": 4119022.176052763}
+{"event": "model_end", "id": "video_sync-9973f8802bf461f6", "time_s": 4119023.852275836, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-8a1c2cf0aa6484c8", "time_s": 4119023.898420553}
+{"event": "encode_start", "id": "video_sync-9973f8802bf461f6", "time_s": 4119023.907639287}
+{"event": "model_start", "id": "video_sync-8a1c2cf0aa6484c8", "time_s": 4119023.92077697}
+{"event": "encode_end", "id": "video_sync-9973f8802bf461f6", "time_s": 4119023.96564705}
+{"event": "queued", "id": "video_sync-b72a6cc455903cab", "time_s": 4119026.781106156}
+{"event": "model_end", "id": "video_sync-8a1c2cf0aa6484c8", "time_s": 4119035.544921292, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-a2638dcce6c2f807", "time_s": 4119036.09601201}
+{"event": "model_start", "id": "video_sync-a2638dcce6c2f807", "time_s": 4119036.103171044}
+{"event": "encode_start", "id": "video_sync-8a1c2cf0aa6484c8", "time_s": 4119036.378716032}
+{"event": "encode_end", "id": "video_sync-8a1c2cf0aa6484c8", "time_s": 4119037.240810672}
+{"event": "model_end", "id": "video_sync-a2638dcce6c2f807", "time_s": 4119040.65025377, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-ac9d955701a81cd4", "time_s": 4119040.695987571}
+{"event": "encode_start", "id": "video_sync-a2638dcce6c2f807", "time_s": 4119040.705207803}
+{"event": "model_start", "id": "video_sync-ac9d955701a81cd4", "time_s": 4119040.722292474}
+{"event": "encode_end", "id": "video_sync-a2638dcce6c2f807", "time_s": 4119040.765466029}
+{"event": "queued", "id": "video_sync-b1a788a424cb0a94", "time_s": 4119050.269490929}
+{"event": "model_end", "id": "video_sync-ac9d955701a81cd4", "time_s": 4119052.36384783, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-b72a6cc455903cab", "time_s": 4119052.887348938}
+{"event": "model_start", "id": "video_sync-b72a6cc455903cab", "time_s": 4119052.894284102}
+{"event": "encode_start", "id": "video_sync-ac9d955701a81cd4", "time_s": 4119053.159469073}
+{"event": "encode_end", "id": "video_sync-ac9d955701a81cd4", "time_s": 4119054.123665882}
+{"event": "model_end", "id": "video_sync-b72a6cc455903cab", "time_s": 4119057.848669347, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-b1a788a424cb0a94", "time_s": 4119057.894449817}
+{"event": "model_start", "id": "video_sync-b1a788a424cb0a94", "time_s": 4119057.900941655}
+{"event": "encode_start", "id": "video_sync-b72a6cc455903cab", "time_s": 4119057.902796085}
+{"event": "encode_end", "id": "video_sync-b72a6cc455903cab", "time_s": 4119057.960301974}
+{"event": "model_end", "id": "video_sync-b1a788a424cb0a94", "time_s": 4119061.911790599, "cfg_hits": 8}
+{"event": "encode_start", "id": "video_sync-b1a788a424cb0a94", "time_s": 4119061.954088872}
+{"event": "encode_end", "id": "video_sync-b1a788a424cb0a94", "time_s": 4119062.014889307}
+{"event": "queued", "id": "video_sync-93e92c023857b6bf", "time_s": 4119066.19684571}
+{"event": "dispatch", "id": "video_sync-93e92c023857b6bf", "time_s": 4119066.197460312}
+{"event": "model_start", "id": "video_sync-93e92c023857b6bf", "time_s": 4119066.205256837}
+{"event": "queued", "id": "video_sync-9b4cdfb59cca0e49", "time_s": 4119068.529110783}
+{"event": "model_end", "id": "video_sync-93e92c023857b6bf", "time_s": 4119069.993260477, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-9b4cdfb59cca0e49", "time_s": 4119070.01787993}
+{"event": "model_start", "id": "video_sync-9b4cdfb59cca0e49", "time_s": 4119070.020486961}
+{"event": "encode_start", "id": "video_sync-93e92c023857b6bf", "time_s": 4119070.026459405}
+{"event": "encode_end", "id": "video_sync-93e92c023857b6bf", "time_s": 4119070.084756877}
+{"event": "model_end", "id": "video_sync-9b4cdfb59cca0e49", "time_s": 4119073.803332118, "cfg_hits": 8}
+{"event": "queued", "id": "video_sync-906051fdbe58fb55", "time_s": 4119073.831204657}
+{"event": "dispatch", "id": "video_sync-906051fdbe58fb55", "time_s": 4119073.832066012}
+{"event": "model_start", "id": "video_sync-906051fdbe58fb55", "time_s": 4119073.835491759}
+{"event": "encode_start", "id": "video_sync-9b4cdfb59cca0e49", "time_s": 4119073.840591338}
+{"event": "encode_end", "id": "video_sync-9b4cdfb59cca0e49", "time_s": 4119073.897276536}
+{"event": "queued", "id": "video_sync-82b5ad978e44b09f", "time_s": 4119075.330541443}
+{"event": "model_end", "id": "video_sync-906051fdbe58fb55", "time_s": 4119077.613436819, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-82b5ad978e44b09f", "time_s": 4119077.63823691}
+{"event": "model_start", "id": "video_sync-82b5ad978e44b09f", "time_s": 4119077.64115475}
+{"event": "encode_start", "id": "video_sync-906051fdbe58fb55", "time_s": 4119077.648102492}
+{"event": "encode_end", "id": "video_sync-906051fdbe58fb55", "time_s": 4119077.706264639}
+{"event": "model_end", "id": "video_sync-82b5ad978e44b09f", "time_s": 4119081.417777603, "cfg_hits": 8}
+{"event": "encode_start", "id": "video_sync-82b5ad978e44b09f", "time_s": 4119081.450533872}
+{"event": "encode_end", "id": "video_sync-82b5ad978e44b09f", "time_s": 4119081.516763117}
+{"event": "queued", "id": "video_sync-b757d1e94e3fe4e3", "time_s": 4119093.949897871}
+{"event": "dispatch", "id": "video_sync-b757d1e94e3fe4e3", "time_s": 4119093.950425265}
+{"event": "model_start", "id": "video_sync-b757d1e94e3fe4e3", "time_s": 4119093.958909513}
+{"event": "model_end", "id": "video_sync-b757d1e94e3fe4e3", "time_s": 4119097.768793657, "cfg_hits": 8}
+{"event": "encode_start", "id": "video_sync-b757d1e94e3fe4e3", "time_s": 4119097.801122886}
+{"event": "encode_end", "id": "video_sync-b757d1e94e3fe4e3", "time_s": 4119097.869397062}
+{"event": "queued", "id": "video_sync-a68dc35d44d08961", "time_s": 4119109.554290731}
+{"event": "dispatch", "id": "video_sync-a68dc35d44d08961", "time_s": 4119109.555075255}
+{"event": "model_start", "id": "video_sync-a68dc35d44d08961", "time_s": 4119109.559858533}
+{"event": "queued", "id": "video_sync-bc634227bd325139", "time_s": 4119112.25491246}
+{"event": "model_end", "id": "video_sync-a68dc35d44d08961", "time_s": 4119113.366392197, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-bc634227bd325139", "time_s": 4119113.391718511}
+{"event": "model_start", "id": "video_sync-bc634227bd325139", "time_s": 4119113.394870149}
+{"event": "encode_start", "id": "video_sync-a68dc35d44d08961", "time_s": 4119113.405718785}
+{"event": "encode_end", "id": "video_sync-a68dc35d44d08961", "time_s": 4119113.4615741}
+{"event": "model_end", "id": "video_sync-bc634227bd325139", "time_s": 4119117.163266884, "cfg_hits": 8}
+{"event": "encode_start", "id": "video_sync-bc634227bd325139", "time_s": 4119117.20286157}
+{"event": "encode_end", "id": "video_sync-bc634227bd325139", "time_s": 4119117.268098859}
+{"event": "queued", "id": "video_sync-a5e1587611b4de00", "time_s": 4119120.032882166}
+{"event": "dispatch", "id": "video_sync-a5e1587611b4de00", "time_s": 4119120.033681478}
+{"event": "model_start", "id": "video_sync-a5e1587611b4de00", "time_s": 4119120.040957683}
+{"event": "model_end", "id": "video_sync-a5e1587611b4de00", "time_s": 4119123.83459598, "cfg_hits": 8}
+{"event": "encode_start", "id": "video_sync-a5e1587611b4de00", "time_s": 4119123.871927336}
+{"event": "encode_end", "id": "video_sync-a5e1587611b4de00", "time_s": 4119123.938066988}
+{"event": "queued", "id": "video_sync-bcf99f55d4e74e6e", "time_s": 4119127.202733064}
+{"event": "dispatch", "id": "video_sync-bcf99f55d4e74e6e", "time_s": 4119127.203664828}
+{"event": "model_start", "id": "video_sync-bcf99f55d4e74e6e", "time_s": 4119127.20928589}
+{"event": "queued", "id": "video_sync-9ed92bedf07c072f", "time_s": 4119128.488995356}
+{"event": "model_end", "id": "video_sync-bcf99f55d4e74e6e", "time_s": 4119130.973161768, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-9ed92bedf07c072f", "time_s": 4119130.998623588}
+{"event": "encode_start", "id": "video_sync-bcf99f55d4e74e6e", "time_s": 4119131.009788873}
+{"event": "model_start", "id": "video_sync-9ed92bedf07c072f", "time_s": 4119131.014366626}
+{"event": "encode_end", "id": "video_sync-bcf99f55d4e74e6e", "time_s": 4119131.068271082}
+{"event": "queued", "id": "video_sync-984c3ddc9b9dafab", "time_s": 4119139.443232296}
+{"event": "model_end", "id": "video_sync-9ed92bedf07c072f", "time_s": 4119142.566619026, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-984c3ddc9b9dafab", "time_s": 4119143.021199708}
+{"event": "model_start", "id": "video_sync-984c3ddc9b9dafab", "time_s": 4119143.028777909}
+{"event": "encode_start", "id": "video_sync-9ed92bedf07c072f", "time_s": 4119143.317485417}
+{"event": "encode_end", "id": "video_sync-9ed92bedf07c072f", "time_s": 4119144.324585259}
+{"event": "queued", "id": "video_sync-8cf74713f47a048a", "time_s": 4119145.358761564}
+{"event": "model_end", "id": "video_sync-984c3ddc9b9dafab", "time_s": 4119147.559191727, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-8cf74713f47a048a", "time_s": 4119147.604576295}
+{"event": "model_start", "id": "video_sync-8cf74713f47a048a", "time_s": 4119147.611978472}
+{"event": "encode_start", "id": "video_sync-984c3ddc9b9dafab", "time_s": 4119147.611963578}
+{"event": "encode_end", "id": "video_sync-984c3ddc9b9dafab", "time_s": 4119147.675568112}
+{"event": "model_end", "id": "video_sync-8cf74713f47a048a", "time_s": 4119151.64208497, "cfg_hits": 8}
+{"event": "encode_start", "id": "video_sync-8cf74713f47a048a", "time_s": 4119151.685543116}
+{"event": "encode_end", "id": "video_sync-8cf74713f47a048a", "time_s": 4119151.752672629}
+{"event": "queued", "id": "video_sync-9c032717bedae69c", "time_s": 4119156.871155157}
+{"event": "dispatch", "id": "video_sync-9c032717bedae69c", "time_s": 4119156.871563657}
+{"event": "model_start", "id": "video_sync-9c032717bedae69c", "time_s": 4119156.878021306}
+{"event": "model_end", "id": "video_sync-9c032717bedae69c", "time_s": 4119160.766660683, "cfg_hits": 8}
+{"event": "encode_start", "id": "video_sync-9c032717bedae69c", "time_s": 4119160.799200838}
+{"event": "encode_end", "id": "video_sync-9c032717bedae69c", "time_s": 4119160.864812021}
+{"event": "queued", "id": "video_sync-82bf5b2447af0376", "time_s": 4119162.647993316}
+{"event": "dispatch", "id": "video_sync-82bf5b2447af0376", "time_s": 4119162.648453162}
+{"event": "model_start", "id": "video_sync-82bf5b2447af0376", "time_s": 4119162.653568797}
+{"event": "queued", "id": "video_sync-92e5ec7ea1a89fe7", "time_s": 4119162.653630232}
+{"event": "queued", "id": "video_sync-b801a0e003907090", "time_s": 4119165.63868813}
+{"event": "queued", "id": "video_sync-b1a31f738b2ae1ce", "time_s": 4119165.786797936}
+{"event": "model_end", "id": "video_sync-82bf5b2447af0376", "time_s": 4119166.457721097, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-92e5ec7ea1a89fe7", "time_s": 4119166.482617511}
+{"event": "model_start", "id": "video_sync-92e5ec7ea1a89fe7", "time_s": 4119166.485941417}
+{"event": "encode_start", "id": "video_sync-82bf5b2447af0376", "time_s": 4119166.490018922}
+{"event": "encode_end", "id": "video_sync-82bf5b2447af0376", "time_s": 4119166.548050028}
+{"event": "model_end", "id": "video_sync-92e5ec7ea1a89fe7", "time_s": 4119170.266486103, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-b801a0e003907090", "time_s": 4119170.288482216}
+{"event": "model_start", "id": "video_sync-b801a0e003907090", "time_s": 4119170.29149124}
+{"event": "encode_start", "id": "video_sync-92e5ec7ea1a89fe7", "time_s": 4119170.297129919}
+{"event": "encode_end", "id": "video_sync-92e5ec7ea1a89fe7", "time_s": 4119170.355298297}
+{"event": "model_end", "id": "video_sync-b801a0e003907090", "time_s": 4119174.069514619, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-b1a31f738b2ae1ce", "time_s": 4119174.094755832}
+{"event": "model_start", "id": "video_sync-b1a31f738b2ae1ce", "time_s": 4119174.098053972}
+{"event": "encode_start", "id": "video_sync-b801a0e003907090", "time_s": 4119174.102576107}
+{"event": "encode_end", "id": "video_sync-b801a0e003907090", "time_s": 4119174.159245997}
+{"event": "model_end", "id": "video_sync-b1a31f738b2ae1ce", "time_s": 4119177.870143216, "cfg_hits": 8}
+{"event": "encode_start", "id": "video_sync-b1a31f738b2ae1ce", "time_s": 4119177.903724044}
+{"event": "encode_end", "id": "video_sync-b1a31f738b2ae1ce", "time_s": 4119177.971754632}
+{"event": "queued", "id": "video_sync-b99bce74fbc5c510", "time_s": 4119185.995865985}
+{"event": "dispatch", "id": "video_sync-b99bce74fbc5c510", "time_s": 4119185.996685002}
+{"event": "model_start", "id": "video_sync-b99bce74fbc5c510", "time_s": 4119186.004146064}
+{"event": "model_end", "id": "video_sync-b99bce74fbc5c510", "time_s": 4119189.813414434, "cfg_hits": 8}
+{"event": "encode_start", "id": "video_sync-b99bce74fbc5c510", "time_s": 4119189.846711082}
+{"event": "encode_end", "id": "video_sync-b99bce74fbc5c510", "time_s": 4119189.913657662}
+{"event": "queued", "id": "video_sync-8f3de23fb5b6af9a", "time_s": 4119202.104083116}
+{"event": "dispatch", "id": "video_sync-8f3de23fb5b6af9a", "time_s": 4119202.104541847}
+{"event": "model_start", "id": "video_sync-8f3de23fb5b6af9a", "time_s": 4119202.113650582}
+{"event": "model_end", "id": "video_sync-8f3de23fb5b6af9a", "time_s": 4119205.938491849, "cfg_hits": 8}
+{"event": "encode_start", "id": "video_sync-8f3de23fb5b6af9a", "time_s": 4119205.970590448}
+{"event": "encode_end", "id": "video_sync-8f3de23fb5b6af9a", "time_s": 4119206.038164249}
+{"event": "queued", "id": "video_sync-b7a571dae1c76206", "time_s": 4119215.707091943}
+{"event": "dispatch", "id": "video_sync-b7a571dae1c76206", "time_s": 4119215.707776098}
+{"event": "model_start", "id": "video_sync-b7a571dae1c76206", "time_s": 4119215.713142398}
+{"event": "queued", "id": "video_sync-8dbce3de2877ba92", "time_s": 4119218.508038244}
+{"event": "queued", "id": "video_sync-9bedbcf80e6b8752", "time_s": 4119218.960631455}
+{"event": "model_end", "id": "video_sync-b7a571dae1c76206", "time_s": 4119219.514181744, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-8dbce3de2877ba92", "time_s": 4119219.539478711}
+{"event": "model_start", "id": "video_sync-8dbce3de2877ba92", "time_s": 4119219.54245068}
+{"event": "encode_start", "id": "video_sync-b7a571dae1c76206", "time_s": 4119219.549562762}
+{"event": "encode_end", "id": "video_sync-b7a571dae1c76206", "time_s": 4119219.609352077}
+{"event": "model_end", "id": "video_sync-8dbce3de2877ba92", "time_s": 4119223.325486557, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-9bedbcf80e6b8752", "time_s": 4119223.349821271}
+{"event": "model_start", "id": "video_sync-9bedbcf80e6b8752", "time_s": 4119223.353193363}
+{"event": "encode_start", "id": "video_sync-8dbce3de2877ba92", "time_s": 4119223.359147951}
+{"event": "encode_end", "id": "video_sync-8dbce3de2877ba92", "time_s": 4119223.416489431}
+{"event": "model_end", "id": "video_sync-9bedbcf80e6b8752", "time_s": 4119227.211067515, "cfg_hits": 8}
+{"event": "encode_start", "id": "video_sync-9bedbcf80e6b8752", "time_s": 4119227.253551986}
+{"event": "encode_end", "id": "video_sync-9bedbcf80e6b8752", "time_s": 4119227.310111149}
+{"event": "queued", "id": "video_sync-a2ceca21bcf093aa", "time_s": 4119235.027775598}
+{"event": "dispatch", "id": "video_sync-a2ceca21bcf093aa", "time_s": 4119235.028308368}
+{"event": "model_start", "id": "video_sync-a2ceca21bcf093aa", "time_s": 4119235.034083047}
+{"event": "model_end", "id": "video_sync-a2ceca21bcf093aa", "time_s": 4119238.839107723, "cfg_hits": 8}
+{"event": "encode_start", "id": "video_sync-a2ceca21bcf093aa", "time_s": 4119238.871448268}
+{"event": "encode_end", "id": "video_sync-a2ceca21bcf093aa", "time_s": 4119238.938460753}
+{"event": "queued", "id": "video_sync-a069622e78dd7b3d", "time_s": 4119257.472741859}
+{"event": "dispatch", "id": "video_sync-a069622e78dd7b3d", "time_s": 4119257.473226996}
+{"event": "model_start", "id": "video_sync-a069622e78dd7b3d", "time_s": 4119257.501219083}
+{"event": "queued", "id": "video_sync-a599a128be411718", "time_s": 4119258.126543713}
+{"event": "queued", "id": "video_sync-8aaa26b8e4816bbb", "time_s": 4119263.239619812}
+{"event": "queued", "id": "video_sync-ba202c0b9730c983", "time_s": 4119263.753556445}
+{"event": "model_end", "id": "video_sync-a069622e78dd7b3d", "time_s": 4119269.074477583, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-a599a128be411718", "time_s": 4119269.532524946}
+{"event": "model_start", "id": "video_sync-a599a128be411718", "time_s": 4119269.54044982}
+{"event": "encode_start", "id": "video_sync-a069622e78dd7b3d", "time_s": 4119269.814657605}
+{"event": "encode_end", "id": "video_sync-a069622e78dd7b3d", "time_s": 4119270.763831327}
+{"event": "model_end", "id": "video_sync-a599a128be411718", "time_s": 4119274.040597022, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-8aaa26b8e4816bbb", "time_s": 4119274.083756087}
+{"event": "encode_start", "id": "video_sync-a599a128be411718", "time_s": 4119274.096062852}
+{"event": "model_start", "id": "video_sync-8aaa26b8e4816bbb", "time_s": 4119274.108751752}
+{"event": "encode_end", "id": "video_sync-a599a128be411718", "time_s": 4119274.156999001}
+{"event": "queued", "id": "video_sync-9f900ae1c85d3d51", "time_s": 4119274.693394827}
+{"event": "model_end", "id": "video_sync-8aaa26b8e4816bbb", "time_s": 4119285.74397554, "cfg_hits": 8}
+{"event": "queued", "id": "video_sync-818112474bd02efb", "time_s": 4119285.757520001}
+{"event": "dispatch", "id": "video_sync-ba202c0b9730c983", "time_s": 4119286.276960644}
+{"event": "model_start", "id": "video_sync-ba202c0b9730c983", "time_s": 4119286.293625939}
+{"event": "encode_start", "id": "video_sync-8aaa26b8e4816bbb", "time_s": 4119286.557175908}
+{"event": "encode_end", "id": "video_sync-8aaa26b8e4816bbb", "time_s": 4119287.507196231}
+{"event": "queued", "id": "video_sync-b663f318731b7d86", "time_s": 4119287.523208366}
+{"event": "model_end", "id": "video_sync-ba202c0b9730c983", "time_s": 4119290.811550842, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-9f900ae1c85d3d51", "time_s": 4119290.855051415}
+{"event": "encode_start", "id": "video_sync-ba202c0b9730c983", "time_s": 4119290.867731703}
+{"event": "model_start", "id": "video_sync-9f900ae1c85d3d51", "time_s": 4119290.881350181}
+{"event": "encode_end", "id": "video_sync-ba202c0b9730c983", "time_s": 4119290.926308983}
+{"event": "queued", "id": "video_sync-9c1a7259ec86eb05", "time_s": 4119291.751132968}
+{"event": "queued", "id": "video_sync-8ceddbaa2dd0918f", "time_s": 4119297.819970905}
+{"event": "queued", "id": "video_sync-bdf3e8afce3518ea", "time_s": 4119300.201941576}
+{"event": "model_end", "id": "video_sync-9f900ae1c85d3d51", "time_s": 4119302.513420634, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-818112474bd02efb", "time_s": 4119303.07377982}
+{"event": "model_start", "id": "video_sync-818112474bd02efb", "time_s": 4119303.088594571}
+{"event": "encode_start", "id": "video_sync-9f900ae1c85d3d51", "time_s": 4119303.366993662}
+{"event": "encode_end", "id": "video_sync-9f900ae1c85d3d51", "time_s": 4119304.320610045}
+{"event": "model_end", "id": "video_sync-818112474bd02efb", "time_s": 4119307.590766581, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-b663f318731b7d86", "time_s": 4119307.636828496}
+{"event": "model_start", "id": "video_sync-b663f318731b7d86", "time_s": 4119307.643768672}
+{"event": "encode_start", "id": "video_sync-818112474bd02efb", "time_s": 4119307.646407246}
+{"event": "encode_end", "id": "video_sync-818112474bd02efb", "time_s": 4119307.704709719}
+{"event": "model_end", "id": "video_sync-b663f318731b7d86", "time_s": 4119311.637896644, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-9c1a7259ec86eb05", "time_s": 4119311.672084161}
+{"event": "encode_start", "id": "video_sync-b663f318731b7d86", "time_s": 4119311.686723621}
+{"event": "model_start", "id": "video_sync-9c1a7259ec86eb05", "time_s": 4119311.697844958}
+{"event": "encode_end", "id": "video_sync-b663f318731b7d86", "time_s": 4119311.745134122}
+{"event": "queued", "id": "video_sync-a2d6719815e748c8", "time_s": 4119315.890717473}
+{"event": "queued", "id": "video_sync-b8ef4755ea065119", "time_s": 4119320.113812192}
+{"event": "queued", "id": "video_sync-ab5bb0a07b078015", "time_s": 4119321.906486479}
+{"event": "model_end", "id": "video_sync-9c1a7259ec86eb05", "time_s": 4119323.32107032, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-8ceddbaa2dd0918f", "time_s": 4119323.789532925}
+{"event": "model_start", "id": "video_sync-8ceddbaa2dd0918f", "time_s": 4119323.797383956}
+{"event": "encode_start", "id": "video_sync-9c1a7259ec86eb05", "time_s": 4119324.072467}
+{"event": "encode_end", "id": "video_sync-9c1a7259ec86eb05", "time_s": 4119325.038680887}
+{"event": "queued", "id": "video_sync-a324267547402d05", "time_s": 4119327.851443498}
+{"event": "model_end", "id": "video_sync-8ceddbaa2dd0918f", "time_s": 4119328.285070144, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-bdf3e8afce3518ea", "time_s": 4119328.329133281}
+{"event": "encode_start", "id": "video_sync-8ceddbaa2dd0918f", "time_s": 4119328.341745393}
+{"event": "model_start", "id": "video_sync-bdf3e8afce3518ea", "time_s": 4119328.348677007}
+{"event": "encode_end", "id": "video_sync-8ceddbaa2dd0918f", "time_s": 4119328.406557358}
+{"event": "queued", "id": "video_sync-b9f5f3910904b7a1", "time_s": 4119337.848751098}
+{"event": "queued", "id": "video_sync-92d146a922c75c38", "time_s": 4119339.556461348}
+{"event": "model_end", "id": "video_sync-bdf3e8afce3518ea", "time_s": 4119340.047042005, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-a2d6719815e748c8", "time_s": 4119340.587893068}
+{"event": "model_start", "id": "video_sync-a2d6719815e748c8", "time_s": 4119340.602169924}
+{"event": "encode_start", "id": "video_sync-bdf3e8afce3518ea", "time_s": 4119340.871427419}
+{"event": "encode_end", "id": "video_sync-bdf3e8afce3518ea", "time_s": 4119341.824893487}
+{"event": "queued", "id": "video_sync-a2c6297b1e5b038a", "time_s": 4119342.383648273}
+{"event": "model_end", "id": "video_sync-a2d6719815e748c8", "time_s": 4119345.110794516, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-b8ef4755ea065119", "time_s": 4119345.155784705}
+{"event": "encode_start", "id": "video_sync-a2d6719815e748c8", "time_s": 4119345.169674897}
+{"event": "model_start", "id": "video_sync-b8ef4755ea065119", "time_s": 4119345.181624621}
+{"event": "encode_end", "id": "video_sync-a2d6719815e748c8", "time_s": 4119345.23338494}
+{"event": "model_end", "id": "video_sync-b8ef4755ea065119", "time_s": 4119356.806577043, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-ab5bb0a07b078015", "time_s": 4119357.354816899}
+{"event": "model_start", "id": "video_sync-ab5bb0a07b078015", "time_s": 4119357.371171273}
+{"event": "encode_start", "id": "video_sync-b8ef4755ea065119", "time_s": 4119357.642970129}
+{"event": "encode_end", "id": "video_sync-b8ef4755ea065119", "time_s": 4119358.608186715}
+{"event": "model_end", "id": "video_sync-ab5bb0a07b078015", "time_s": 4119361.88769927, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-a324267547402d05", "time_s": 4119361.933117376}
+{"event": "encode_start", "id": "video_sync-ab5bb0a07b078015", "time_s": 4119361.945095916}
+{"event": "model_start", "id": "video_sync-a324267547402d05", "time_s": 4119361.955898721}
+{"event": "encode_end", "id": "video_sync-ab5bb0a07b078015", "time_s": 4119362.00828384}
+{"event": "model_end", "id": "video_sync-a324267547402d05", "time_s": 4119373.63270771, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-b9f5f3910904b7a1", "time_s": 4119374.179897106}
+{"event": "model_start", "id": "video_sync-b9f5f3910904b7a1", "time_s": 4119374.216445125}
+{"event": "encode_start", "id": "video_sync-a324267547402d05", "time_s": 4119374.46154901}
+{"event": "encode_end", "id": "video_sync-a324267547402d05", "time_s": 4119375.420027065}
+{"event": "queued", "id": "video_sync-9550dc404e2edf07", "time_s": 4119383.068544767}
+{"event": "model_end", "id": "video_sync-b9f5f3910904b7a1", "time_s": 4119386.322556494, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-92d146a922c75c38", "time_s": 4119386.877791501}
+{"event": "model_start", "id": "video_sync-92d146a922c75c38", "time_s": 4119386.919004886}
+{"event": "encode_start", "id": "video_sync-b9f5f3910904b7a1", "time_s": 4119387.162413551}
+{"event": "encode_end", "id": "video_sync-b9f5f3910904b7a1", "time_s": 4119388.117829829}
+{"event": "queued", "id": "video_sync-9e47af1e91b6c74c", "time_s": 4119391.076838803}
+{"event": "queued", "id": "video_sync-94f64e99f69e3e08", "time_s": 4119395.507325485}
+{"event": "model_end", "id": "video_sync-92d146a922c75c38", "time_s": 4119399.095307177, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-a2c6297b1e5b038a", "time_s": 4119399.591868193}
+{"event": "model_start", "id": "video_sync-a2c6297b1e5b038a", "time_s": 4119399.600181781}
+{"event": "encode_start", "id": "video_sync-92d146a922c75c38", "time_s": 4119399.891461986}
+{"event": "encode_end", "id": "video_sync-92d146a922c75c38", "time_s": 4119400.839311104}
+{"event": "queued", "id": "video_sync-80224f9f9910435b", "time_s": 4119401.067614779}
+{"event": "queued", "id": "video_sync-81b527bd5b1e0ed6", "time_s": 4119402.029109223}
+{"event": "queued", "id": "video_sync-840ec935ec5714d4", "time_s": 4119403.974508234}
+{"event": "model_end", "id": "video_sync-a2c6297b1e5b038a", "time_s": 4119404.148260761, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-9550dc404e2edf07", "time_s": 4119404.193903028}
+{"event": "model_start", "id": "video_sync-9550dc404e2edf07", "time_s": 4119404.20013556}
+{"event": "encode_start", "id": "video_sync-a2c6297b1e5b038a", "time_s": 4119404.202516645}
+{"event": "encode_end", "id": "video_sync-a2c6297b1e5b038a", "time_s": 4119404.260969707}
+{"event": "queued", "id": "video_sync-9fda32b5e3778bd6", "time_s": 4119407.144663849}
+{"event": "model_end", "id": "video_sync-9550dc404e2edf07", "time_s": 4119408.226653543, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-9e47af1e91b6c74c", "time_s": 4119408.260429354}
+{"event": "model_start", "id": "video_sync-9e47af1e91b6c74c", "time_s": 4119408.264329744}
+{"event": "encode_start", "id": "video_sync-9550dc404e2edf07", "time_s": 4119408.271223471}
+{"event": "encode_end", "id": "video_sync-9550dc404e2edf07", "time_s": 4119408.332595499}
+{"event": "model_end", "id": "video_sync-9e47af1e91b6c74c", "time_s": 4119412.31632518, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-94f64e99f69e3e08", "time_s": 4119412.351225309}
+{"event": "encode_start", "id": "video_sync-9e47af1e91b6c74c", "time_s": 4119412.363722798}
+{"event": "model_start", "id": "video_sync-94f64e99f69e3e08", "time_s": 4119412.371320143}
+{"event": "encode_end", "id": "video_sync-9e47af1e91b6c74c", "time_s": 4119412.422252997}
+{"event": "queued", "id": "video_sync-b5e63fb5ac63fb6e", "time_s": 4119413.895398596}
+{"event": "queued", "id": "video_sync-82441b5017c85ecd", "time_s": 4119415.895045309}
+{"event": "queued", "id": "video_sync-8d0b09bca0d5895e", "time_s": 4119417.818837065}
+{"event": "queued", "id": "video_sync-abb45dbb20b85679", "time_s": 4119418.354830475}
+{"event": "model_end", "id": "video_sync-94f64e99f69e3e08", "time_s": 4119423.983986254, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-80224f9f9910435b", "time_s": 4119424.474694763}
+{"event": "model_start", "id": "video_sync-80224f9f9910435b", "time_s": 4119424.502835973}
+{"event": "encode_start", "id": "video_sync-94f64e99f69e3e08", "time_s": 4119424.805673603}
+{"event": "encode_end", "id": "video_sync-94f64e99f69e3e08", "time_s": 4119425.773951868}
+{"event": "queued", "id": "video_sync-a39f042720b39389", "time_s": 4119425.966632516}
+{"event": "queued", "id": "video_sync-918152d23075717b", "time_s": 4119427.955736146}
+{"event": "model_end", "id": "video_sync-80224f9f9910435b", "time_s": 4119436.641605462, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-81b527bd5b1e0ed6", "time_s": 4119437.197352657}
+{"event": "model_start", "id": "video_sync-81b527bd5b1e0ed6", "time_s": 4119437.213455639}
+{"event": "encode_start", "id": "video_sync-80224f9f9910435b", "time_s": 4119437.53931366}
+{"event": "encode_end", "id": "video_sync-80224f9f9910435b", "time_s": 4119438.48924454}
+{"event": "model_end", "id": "video_sync-81b527bd5b1e0ed6", "time_s": 4119441.746448603, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-840ec935ec5714d4", "time_s": 4119441.782868339}
+{"event": "model_start", "id": "video_sync-840ec935ec5714d4", "time_s": 4119441.786612489}
+{"event": "encode_start", "id": "video_sync-81b527bd5b1e0ed6", "time_s": 4119441.792579851}
+{"event": "encode_end", "id": "video_sync-81b527bd5b1e0ed6", "time_s": 4119441.857093913}
+{"event": "model_end", "id": "video_sync-840ec935ec5714d4", "time_s": 4119445.570402192, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-9fda32b5e3778bd6", "time_s": 4119445.595698307}
+{"event": "encode_start", "id": "video_sync-840ec935ec5714d4", "time_s": 4119445.608811267}
+{"event": "model_start", "id": "video_sync-9fda32b5e3778bd6", "time_s": 4119445.609740597}
+{"event": "encode_end", "id": "video_sync-840ec935ec5714d4", "time_s": 4119445.671139231}
+{"event": "queued", "id": "video_sync-b7786801e1a71f50", "time_s": 4119445.959036337}
+{"event": "model_end", "id": "video_sync-9fda32b5e3778bd6", "time_s": 4119457.189597646, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-b5e63fb5ac63fb6e", "time_s": 4119457.662755836}
+{"event": "model_start", "id": "video_sync-b5e63fb5ac63fb6e", "time_s": 4119457.670356328}
+{"event": "encode_start", "id": "video_sync-9fda32b5e3778bd6", "time_s": 4119457.970091028}
+{"event": "encode_end", "id": "video_sync-9fda32b5e3778bd6", "time_s": 4119458.928461917}
+{"event": "queued", "id": "video_sync-a0516ff217ae0b19", "time_s": 4119460.948376998}
+{"event": "queued", "id": "video_sync-b69cc5b0e178e793", "time_s": 4119461.533838574}
+{"event": "model_end", "id": "video_sync-b5e63fb5ac63fb6e", "time_s": 4119462.203746554, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-82441b5017c85ecd", "time_s": 4119462.249537968}
+{"event": "model_start", "id": "video_sync-82441b5017c85ecd", "time_s": 4119462.255706854}
+{"event": "encode_start", "id": "video_sync-b5e63fb5ac63fb6e", "time_s": 4119462.25885121}
+{"event": "encode_end", "id": "video_sync-b5e63fb5ac63fb6e", "time_s": 4119462.324025695}
+{"event": "queued", "id": "video_sync-89beed109ed946ac", "time_s": 4119463.584736823}
+{"event": "model_end", "id": "video_sync-82441b5017c85ecd", "time_s": 4119466.278772661, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-8d0b09bca0d5895e", "time_s": 4119466.307505163}
+{"event": "encode_start", "id": "video_sync-82441b5017c85ecd", "time_s": 4119466.319982828}
+{"event": "model_start", "id": "video_sync-8d0b09bca0d5895e", "time_s": 4119466.327550063}
+{"event": "encode_end", "id": "video_sync-82441b5017c85ecd", "time_s": 4119466.380014839}
+{"event": "queued", "id": "video_sync-987132c47a00ec23", "time_s": 4119472.024857907}
+{"event": "queued", "id": "video_sync-9ac3fd11ddcf04f0", "time_s": 4119473.89073994}
+{"event": "model_end", "id": "video_sync-8d0b09bca0d5895e", "time_s": 4119477.975486175, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-abb45dbb20b85679", "time_s": 4119478.464274862}
+{"event": "model_start", "id": "video_sync-abb45dbb20b85679", "time_s": 4119478.471857016}
+{"event": "encode_start", "id": "video_sync-8d0b09bca0d5895e", "time_s": 4119478.764317302}
+{"event": "encode_end", "id": "video_sync-8d0b09bca0d5895e", "time_s": 4119479.718404934}
+{"event": "model_end", "id": "video_sync-abb45dbb20b85679", "time_s": 4119482.96447662, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-a39f042720b39389", "time_s": 4119483.009595071}
+{"event": "model_start", "id": "video_sync-a39f042720b39389", "time_s": 4119483.015677331}
+{"event": "encode_start", "id": "video_sync-abb45dbb20b85679", "time_s": 4119483.018649934}
+{"event": "encode_end", "id": "video_sync-abb45dbb20b85679", "time_s": 4119483.076595232}
+{"event": "model_end", "id": "video_sync-a39f042720b39389", "time_s": 4119487.041523889, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-918152d23075717b", "time_s": 4119487.071126399}
+{"event": "model_start", "id": "video_sync-918152d23075717b", "time_s": 4119487.074603861}
+{"event": "encode_start", "id": "video_sync-a39f042720b39389", "time_s": 4119487.081303958}
+{"event": "encode_end", "id": "video_sync-a39f042720b39389", "time_s": 4119487.139154255}
+{"event": "model_end", "id": "video_sync-918152d23075717b", "time_s": 4119491.105947997, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-b7786801e1a71f50", "time_s": 4119491.139480962}
+{"event": "model_start", "id": "video_sync-b7786801e1a71f50", "time_s": 4119491.143875823}
+{"event": "encode_start", "id": "video_sync-918152d23075717b", "time_s": 4119491.149844055}
+{"event": "encode_end", "id": "video_sync-918152d23075717b", "time_s": 4119491.208574851}
+{"event": "model_end", "id": "video_sync-b7786801e1a71f50", "time_s": 4119495.170051044, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-a0516ff217ae0b19", "time_s": 4119495.199057556}
+{"event": "model_start", "id": "video_sync-a0516ff217ae0b19", "time_s": 4119495.202775609}
+{"event": "encode_start", "id": "video_sync-b7786801e1a71f50", "time_s": 4119495.209575529}
+{"event": "encode_end", "id": "video_sync-b7786801e1a71f50", "time_s": 4119495.268093227}
+{"event": "model_end", "id": "video_sync-a0516ff217ae0b19", "time_s": 4119498.987191418, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-b69cc5b0e178e793", "time_s": 4119499.011851009}
+{"event": "model_start", "id": "video_sync-b69cc5b0e178e793", "time_s": 4119499.024835921}
+{"event": "encode_start", "id": "video_sync-a0516ff217ae0b19", "time_s": 4119499.030046768}
+{"event": "encode_end", "id": "video_sync-a0516ff217ae0b19", "time_s": 4119499.088572974}
+{"event": "model_end", "id": "video_sync-b69cc5b0e178e793", "time_s": 4119510.582978391, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-89beed109ed946ac", "time_s": 4119511.054058315}
+{"event": "model_start", "id": "video_sync-89beed109ed946ac", "time_s": 4119511.062767752}
+{"event": "encode_start", "id": "video_sync-b69cc5b0e178e793", "time_s": 4119511.358787397}
+{"event": "encode_end", "id": "video_sync-b69cc5b0e178e793", "time_s": 4119512.320825649}
+{"event": "model_end", "id": "video_sync-89beed109ed946ac", "time_s": 4119515.578430906, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-987132c47a00ec23", "time_s": 4119515.624129522}
+{"event": "model_start", "id": "video_sync-987132c47a00ec23", "time_s": 4119515.629897391}
+{"event": "encode_start", "id": "video_sync-89beed109ed946ac", "time_s": 4119515.638065858}
+{"event": "encode_end", "id": "video_sync-89beed109ed946ac", "time_s": 4119515.694988003}
+{"event": "model_end", "id": "video_sync-987132c47a00ec23", "time_s": 4119519.660963452, "cfg_hits": 8}
+{"event": "dispatch", "id": "video_sync-9ac3fd11ddcf04f0", "time_s": 4119519.690175264}
+{"event": "encode_start", "id": "video_sync-987132c47a00ec23", "time_s": 4119519.701678398}
+{"event": "model_start", "id": "video_sync-9ac3fd11ddcf04f0", "time_s": 4119519.711142811}
+{"event": "encode_end", "id": "video_sync-987132c47a00ec23", "time_s": 4119519.759515885}
+{"event": "model_end", "id": "video_sync-9ac3fd11ddcf04f0", "time_s": 4119531.337401153, "cfg_hits": 8}
+{"event": "encode_start", "id": "video_sync-9ac3fd11ddcf04f0", "time_s": 4119532.308696777}
+{"event": "encode_end", "id": "video_sync-9ac3fd11ddcf04f0", "time_s": 4119533.448130627}
